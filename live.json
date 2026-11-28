@@ -1,6 +1,6 @@
 {
-  "fetched": "2026-11-28T18:09:29.122Z",
-  "fetchedLabel": "Nov 28, 1:09 PM ET",
+  "fetched": "2026-11-28T23:53:56.520Z",
+  "fetchedLabel": "Nov 28, 6:53 PM ET",
   "quotes": [
     {
       "name": "S&P 500",
@@ -61,6 +61,30 @@
   ],
   "headlines": [
     {
+      "title": "'I've been a stay-at-home mom': I'm 50 and have a chronic illness. My husband lost his job. Should he raid his 401(k)?",
+      "url": "https://www.marketwatch.com/story/ive-been-a-stay-at-home-mom-im-50-and-have-a-chronic-illness-my-husband-lost-his-job-should-he-raid-his-401-k-63e59123?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "when": "2026-11-28T22:30:00.000Z"
+    },
+    {
+      "title": "I'm terrified of a market crash. Should I put $400,000 of my $1 million retirement savings into an annuity?",
+      "url": "https://www.marketwatch.com/story/were-in-our-50s-and-terrified-of-a-market-crash-should-we-put-400-000-of-our-1-million-retirement-savings-into-an-annuity-1943f240?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "when": "2026-11-28T22:15:00.000Z"
+    },
+    {
+      "title": "Trump-backed World Liberty Financial blames Binance after crypto token falls more than 50%",
+      "url": "https://www.cnbc.com/2026/11/28/trump-world-liberty-wlfi-token-binance.html",
+      "source": "CNBC",
+      "when": "2026-11-28T21:25:53.000Z"
+    },
+    {
+      "title": "My husband spent $80,000 on a boat, yet says my plans for a $100,000 pottery studio are irresponsible. Who's right?",
+      "url": "https://www.marketwatch.com/story/my-husband-spent-80-000-on-a-boat-yet-says-my-plans-for-a-100-000-pottery-studio-are-irresponsible-whos-right-1a69436a?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "when": "2026-11-28T18:15:00.000Z"
+    },
+    {
       "title": "A 66-year-old nurse is facing down retirement with just $500 saved. Who's to blame?",
       "url": "https://www.marketwatch.com/story/a-66-year-old-nurse-faces-retirement-with-just-500-saved-whos-to-blame-4249a0fd?mod=mw_rss_topstories",
       "source": "MarketWatch",
@@ -103,6 +127,12 @@
       "when": "2026-11-28T14:27:00.000Z"
     },
     {
+      "title": "U.S. denies Iran claims over USS Abraham Lincoln strike and Hormuz tolls",
+      "url": "https://www.cnbc.com/2026/11/28/centcom-iran-abraham-lincoln-hormuz-tanker-claims.html",
+      "source": "CNBC",
+      "when": "2026-11-28T14:06:43.000Z"
+    },
+    {
       "title": "My husband secretly sends his ex-wife $1,500 a month after she lost her job. We have $2.4 million saved. Has he lied by omission?",
       "url": "https://www.marketwatch.com/story/my-husband-secretly-sends-his-ex-wife-1-500-a-month-after-she-lost-her-job-we-have-2-4-million-saved-has-he-lied-by-omission-ede1972a?mod=mw_rss_topstories",
       "source": "MarketWatch",
@@ -113,36 +143,6 @@
       "url": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html",
       "source": "CNBC",
       "when": "2026-11-28T14:00:01.000Z"
-    },
-    {
-      "title": "Billions on the line for Berkshire utility as Oregon's high court reviews wildfire claims",
-      "url": "https://www.cnbc.com/2026/11/28/berkshire-utility-wildfire-claims.html",
-      "source": "CNBC",
-      "when": "2026-11-28T13:46:46.000Z"
-    },
-    {
-      "title": "I hate that Jensen Huang is back at Nvidia, but I love what it's done for my 401(k). Am I a hypocrite?",
-      "url": "https://www.marketwatch.com/story/i-hate-that-jensen-huang-is-back-at-nvidia-but-i-love-what-its-done-for-my-401-k-am-i-a-hypocrite-f63c0303?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "when": "2026-11-28T13:30:00.000Z"
-    },
-    {
-      "title": "The doctor, the patient and the smartwatch: What physicians think of the third voice at your appointment",
-      "url": "https://www.cnbc.com/make-it/2026/11/28/wearable-health-trackers-doctors.html",
-      "source": "CNBC",
-      "when": "2026-11-28T13:00:02.000Z"
-    },
-    {
-      "title": "Clearing out my parents' house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?",
-      "url": "https://www.marketwatch.com/story/clearing-out-my-parents-house-was-a-legal-nightmare-how-can-i-downsize-without-putting-my-children-through-the-same-ordeal-6537d804?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "when": "2026-11-28T13:00:00.000Z"
-    },
-    {
-      "title": "These tech stocks may let you play defense without giving up on AI",
-      "url": "https://www.marketwatch.com/story/these-tech-stocks-may-let-you-play-defense-without-giving-up-on-ai-523ce26d?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "when": "2026-11-28T12:30:00.000Z"
     }
   ],
   "errors": [
