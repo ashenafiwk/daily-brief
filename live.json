@@ -1,148 +1,148 @@
 {
-  "fetched": "2026-12-01T07:11:07.962Z",
-  "fetchedLabel": "Dec 1, 2:11 AM ET",
+  "fetched": "2026-12-02T04:52:14.664Z",
+  "fetchedLabel": "Dec 1, 11:52 PM ET",
   "quotes": [
     {
       "name": "S&P 500",
-      "value": "7,344.73",
-      "chg": "+434.34",
-      "pct": "+6.29%",
+      "value": "7,404.20",
+      "chg": "+167.03",
+      "pct": "+2.31%",
       "dir": "up"
     },
     {
       "name": "Nasdaq",
-      "value": "24,479.21",
-      "chg": "+1861.48",
-      "pct": "+8.23%",
+      "value": "24,800.05",
+      "chg": "+710.49",
+      "pct": "+2.95%",
       "dir": "up"
     },
     {
       "name": "Dow 30",
-      "value": "50,823.73",
-      "chg": "+2676.40",
-      "pct": "+5.56%",
+      "value": "50,935.33",
+      "chg": "+1340.02",
+      "pct": "+2.70%",
       "dir": "up"
     },
     {
       "name": "Russell 2000",
-      "value": "2,751.26",
-      "chg": "+169.47",
-      "pct": "+6.56%",
+      "value": "2,766.06",
+      "chg": "+96.40",
+      "pct": "+3.61%",
       "dir": "up"
     },
     {
       "name": "10Y Treasury",
-      "value": "4.92%",
-      "chg": "+0.00",
-      "pct": "+0.10%",
+      "value": "5.05%",
+      "chg": "+0.15",
+      "pct": "+3.06%",
       "dir": "up"
     },
     {
       "name": "Crude (WTI)",
-      "value": "$83.88",
-      "chg": "+0.20",
-      "pct": "+0.24%",
+      "value": "$86.73",
+      "chg": "+3.05",
+      "pct": "+3.64%",
       "dir": "up"
     },
     {
       "name": "Gold",
-      "value": "$3,673.90",
-      "chg": "+138.10",
-      "pct": "+3.91%",
+      "value": "$3,627.70",
+      "chg": "+91.90",
+      "pct": "+2.60%",
       "dir": "up"
     },
     {
       "name": "VIX",
-      "value": "21.96",
-      "chg": "-4.40",
-      "pct": "-16.69%",
+      "value": "19.26",
+      "chg": "-9.03",
+      "pct": "-31.92%",
       "dir": "down"
     }
   ],
   "headlines": [
     {
-      "title": "Xpeng says its own chip now powers every car it sells — and eyes sales to rival robot, EV makers",
-      "url": "https://www.cnbc.com/2026/12/01/xpeng-turing-ai-chip-sales.html",
+      "title": "Warren Buffett bet on Japan when few others would. It became a $20 billion triumph",
+      "url": "https://www.cnbc.com/2026/12/02/warren-buffett-berkshire-japan-trading-houses-.html",
       "source": "CNBC",
-      "when": "2026-12-01T06:00:01.000Z"
+      "when": "2026-12-02T04:21:06.000Z"
     },
     {
-      "title": "Firm blamed for U.S. air-traffic stoppage last month points to router failure",
-      "url": "https://www.cnbc.com/2026/12/01/air-traffic-us-ground-stop-router-failure.html",
+      "title": "Senate banking chair 'prepared to compel' Lutnick to testify on Nvidia after he backs out",
+      "url": "https://www.cnbc.com/2026/12/01/lutnick-senate-testimony-nvidia-huang.html",
       "source": "CNBC",
-      "when": "2026-12-01T05:50:51.000Z"
+      "when": "2026-12-02T04:20:11.000Z"
     },
     {
-      "title": "China tightens grip on outbound investment as firms grow more cautious of going abroad",
-      "url": "https://www.cnbc.com/2026/12/01/china-investment-trump-nvidia-business-risks-.html",
+      "title": "Nvidia's Jensen Huang says he didn't believe Alice Huang was a Chinese spy",
+      "url": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html",
       "source": "CNBC",
-      "when": "2026-12-01T05:07:54.000Z"
+      "when": "2026-12-02T04:12:42.000Z"
     },
     {
-      "title": "Iran-backed Houthis fire cruise missiles toward Riyadh, Saudi-led coalition says, as fighting escalates",
-      "url": "https://www.cnbc.com/2026/12/01/iran-trump-war-hormuz-oil-.html",
+      "title": "Nvidia CEO Jensen Huang had 'willful blindness' on chips and national security, Mast says",
+      "url": "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html",
       "source": "CNBC",
-      "when": "2026-12-01T04:06:48.000Z"
-    },
-    {
-      "title": "China restricts exports of humanoid robots — and underlying tech",
-      "url": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
-      "source": "CNBC",
-      "when": "2026-12-01T02:56:04.000Z"
-    },
-    {
-      "title": "Nvidia names new compliance chief role reporting to Jensen Huang",
-      "url": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-new-compliance-chief.html",
-      "source": "CNBC",
-      "when": "2026-12-01T02:39:40.000Z"
-    },
-    {
-      "title": "Amazon unveils AI-powered word processor, spreadsheet apps to challenge Microsoft",
-      "url": "https://www.cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html",
-      "source": "CNBC",
-      "when": "2026-11-30T23:39:36.000Z"
-    },
-    {
-      "title": "Jim Cramer says Anthropic's stock rebound 'changes everything' for the market",
-      "url": "https://www.cnbc.com/2026/11/30/jim-cramer-anthropic-stock-rebound-ai-market.html",
-      "source": "CNBC",
-      "when": "2026-11-30T23:27:29.000Z"
-    },
-    {
-      "title": "CNBC's The China Connection newsletter: World after Nvidia",
-      "url": "https://www.cnbc.com/2026/11/30/cnbcs-the-china-connection-newsletter-world-after-nvidia.html",
-      "source": "CNBC",
-      "when": "2026-11-30T23:00:01.000Z"
-    },
-    {
-      "title": "Democrats slam House intelligence panel leadership's exclusion from Huang interview",
-      "url": "https://www.cnbc.com/2026/11/30/jensen-huang-nvidia-congress.html",
-      "source": "CNBC",
-      "when": "2026-11-30T22:34:10.000Z"
+      "when": "2026-12-02T03:32:08.000Z"
     },
     {
       "title": "My husband covers his dad's housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
       "url": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "when": "2026-11-30T22:30:00.000Z"
+      "when": "2026-12-02T03:15:00.000Z"
     },
     {
-      "title": "Will stocks go up in December? What history shows for the Dow, S&P 500 and Nasdaq.",
-      "url": "https://www.marketwatch.com/story/will-stocks-go-up-in-december-what-history-shows-for-the-dow-s-p-500-and-nasdaq-2dd8622a?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "when": "2026-11-30T22:29:00.000Z"
-    },
-    {
-      "title": "This biotech's stock rocketed 92% after lung-cancer drug outperforms Merck's Keytruda",
-      "url": "https://www.marketwatch.com/story/this-biotechs-stock-rocketed-68-after-lung-cancer-drug-outperforms-mercks-keytruda-3e0823c6?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "when": "2026-11-30T22:08:00.000Z"
-    },
-    {
-      "title": "U.S. warns new Chinese rules pose 'heightened risks' for businesses",
-      "url": "https://www.cnbc.com/2026/11/30/trump-china-business-risks-nvidia.html",
+      "title": "Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates",
+      "url": "https://www.cnbc.com/2026/12/02/australia-gdp-q3-growth-economy-.html",
       "source": "CNBC",
-      "when": "2026-11-30T22:02:52.000Z"
+      "when": "2026-12-02T01:15:17.000Z"
+    },
+    {
+      "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
+      "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+      "source": "CNBC",
+      "when": "2026-12-02T01:10:27.000Z"
+    },
+    {
+      "title": "Warren Buffett, the world's best-known investor and former chairman of Berkshire Hathaway, dies at 96",
+      "url": "https://www.marketwatch.com/story/warren-buffett-the-worlds-best-known-investor-and-former-chairman-of-berkshire-hathaway-dies-at-96-85fa29c9?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "when": "2026-12-02T01:07:00.000Z"
+    },
+    {
+      "title": "Corporate insiders are buying the dip again — and that's a good sign for the stock market",
+      "url": "https://www.marketwatch.com/story/corporate-insiders-are-buying-the-dip-again-and-thats-a-good-sign-for-the-stock-market-84557ecf?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "when": "2026-12-02T01:00:00.000Z"
+    },
+    {
+      "title": "Microsoft Outlook outage could cost nearly $500 million in lost revenue, exec says",
+      "url": "https://www.cnbc.com/2026/12/01/microsoft-outlook-outage-revenue-impact.html",
+      "source": "CNBC",
+      "when": "2026-12-02T00:42:10.000Z"
+    },
+    {
+      "title": "My wealthy brother and I split a $6,000 bill 50/50 for our parents' Christmas flights and hotel. Is that fair?",
+      "url": "https://www.marketwatch.com/story/my-wealthy-brother-and-i-split-a-6-000-bill-to-host-our-parents-for-christmas-50-50-is-that-fair-6064feca?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "when": "2026-12-02T00:30:00.000Z"
+    },
+    {
+      "title": "Treasury yields and oil prices are surging: Why this time it could actually signal good news for the economy",
+      "url": "https://www.marketwatch.com/story/treasury-yields-and-oil-prices-are-surging-why-this-time-it-could-actually-signal-good-news-for-the-economy-e1fbd1fc?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "when": "2026-12-02T00:30:00.000Z"
+    },
+    {
+      "title": "I used air miles to purchase flights for my partner and me. He insists that's free money. Who's right?",
+      "url": "https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "when": "2026-12-02T00:00:00.000Z"
+    },
+    {
+      "title": "Trump Account 'Invest America Fund' will allow donors to pool funds",
+      "url": "https://www.cnbc.com/2026/12/01/trump-account-invest-america-fund.html",
+      "source": "CNBC",
+      "when": "2026-12-01T23:49:38.000Z"
     }
   ],
   "errors": [
