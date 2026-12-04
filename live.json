@@ -1,148 +1,148 @@
 {
-  "fetched": "2026-12-04T14:33:04.039Z",
-  "fetchedLabel": "Dec 4, 9:33 AM ET",
+  "fetched": "2026-12-04T22:23:59.341Z",
+  "fetchedLabel": "Dec 4, 5:23 PM ET",
   "quotes": [
     {
       "name": "S&P 500",
-      "value": "7,366.92",
-      "chg": "+69.43",
-      "pct": "+0.95%",
-      "dir": "up"
+      "value": "7,297.07",
+      "chg": "-0.42",
+      "pct": "-0.01%",
+      "dir": "down"
     },
     {
       "name": "Nasdaq",
-      "value": "24,506.70",
-      "chg": "+377.20",
-      "pct": "+1.56%",
+      "value": "24,186.78",
+      "chg": "+57.28",
+      "pct": "+0.24%",
       "dir": "up"
     },
     {
       "name": "Dow 30",
-      "value": "51,323.28",
-      "chg": "+548.34",
-      "pct": "+1.08%",
-      "dir": "up"
+      "value": "50,760.79",
+      "chg": "-14.15",
+      "pct": "-0.03%",
+      "dir": "down"
     },
     {
       "name": "Russell 2000",
-      "value": "2,778.70",
-      "chg": "+28.40",
-      "pct": "+1.03%",
+      "value": "2,772.90",
+      "chg": "+22.60",
+      "pct": "+0.82%",
       "dir": "up"
     },
     {
       "name": "10Y Treasury",
-      "value": "5.03%",
-      "chg": "+0.11",
-      "pct": "+2.17%",
+      "value": "5.02%",
+      "chg": "+0.10",
+      "pct": "+2.01%",
       "dir": "up"
     },
     {
       "name": "Crude (WTI)",
-      "value": "$82.33",
-      "chg": "-0.07",
-      "pct": "-0.08%",
-      "dir": "down"
+      "value": "$83.07",
+      "chg": "+0.67",
+      "pct": "+0.81%",
+      "dir": "up"
     },
     {
       "name": "Gold",
-      "value": "$3,732.00",
-      "chg": "+66.20",
-      "pct": "+1.81%",
+      "value": "$3,820.10",
+      "chg": "+154.30",
+      "pct": "+4.21%",
       "dir": "up"
     },
     {
       "name": "VIX",
-      "value": "19.76",
-      "chg": "-2.20",
-      "pct": "-10.02%",
+      "value": "21.67",
+      "chg": "-0.29",
+      "pct": "-1.32%",
       "dir": "down"
     }
   ],
   "headlines": [
     {
-      "title": "Trump says he 'saw nothing criminal' in Huang's testimony, wants Congress to wrap hearings",
-      "url": "https://www.cnbc.com/2026/12/04/trump-jensen-huang-nvidia-china.html",
+      "title": "Jensen Huang to testify at closed-door House Intelligence hearing Dec. 10, committee says",
+      "url": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html",
       "source": "CNBC",
-      "when": "2026-12-04T14:30:37.000Z"
+      "when": "2026-12-04T22:23:38.000Z"
     },
     {
-      "title": "Jobs market hits the brakes with 6,000 drop in November, clouding the picture for the Fed",
-      "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+      "title": "Nvidia delays 10-Q report, investigates ex-sales chief for relationship with customer",
+      "url": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
       "source": "CNBC",
-      "when": "2026-12-04T14:29:04.000Z"
+      "when": "2026-12-04T22:22:46.000Z"
     },
     {
-      "title": "A new memory stock could soon be headed to the U.S. market",
-      "url": "https://www.marketwatch.com/story/a-new-memory-stock-could-soon-be-headed-to-the-u-s-market-4d6e875e?mod=mw_rss_topstories",
+      "title": "My wife and I have $4 million in a traditional 401(k) after 50 years of marriage. How do we avoid a huge tax bill?",
+      "url": "https://www.marketwatch.com/story/we-have-4-million-in-a-traditional-401-k-after-50-years-of-marriage-do-we-face-astronomical-taxes-013b38b6?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "when": "2026-12-04T14:29:00.000Z"
+      "when": "2026-12-04T22:15:00.000Z"
     },
     {
-      "title": "Our top 10 things to watch in the stock market Friday",
-      "url": "https://www.cnbc.com/investingclub/2026/12/04/our-top-10-things-to-watch-in-the-stock-market-friday.html",
+      "title": "TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech",
+      "url": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html",
       "source": "CNBC",
-      "when": "2026-12-04T14:20:33.000Z"
+      "when": "2026-12-04T22:03:36.000Z"
     },
     {
-      "title": "'He wants to play golf': My husband broke his promise to retire by the ocean. Do I go to battle over this?",
-      "url": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
+      "title": "'We live on a pension and Social Security': My wife and I are financially secure, but we're afraid to touch our nest egg. What'...",
+      "url": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "when": "2026-12-04T14:15:00.000Z"
+      "when": "2026-12-04T22:00:00.000Z"
     },
     {
-      "title": "Deadline extended: Nominate a leader for the 2027 CNBC Changemakers list of women transforming business",
-      "url": "https://www.cnbc.com/2026/09/29/2027-cnbc-changemakers-nominate-leader-women-transforming-business.html",
-      "source": "CNBC",
-      "when": "2026-12-04T14:00:32.000Z"
-    },
-    {
-      "title": "Pathstone launches private aviation advisory as wealth managers broaden services for the ultra-rich",
-      "url": "https://www.cnbc.com/2026/12/04/pathstone-launches-private-aviation-advisory-for-ultra-rich-clients.html",
-      "source": "CNBC",
-      "when": "2026-12-04T14:00:02.000Z"
-    },
-    {
-      "title": "The cyber industry's 'open secret': AI attacks are overwhelming the firms meant to stop them",
-      "url": "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html",
-      "source": "CNBC",
-      "when": "2026-12-04T13:58:13.000Z"
-    },
-    {
-      "title": "World economy's 'buffers wearing thin' as OECD warns AI sell-off could hamper global growth",
-      "url": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
-      "source": "CNBC",
-      "when": "2026-12-04T13:57:27.000Z"
-    },
-    {
-      "title": "Bitcoin flirts with breaking $50,000 mark after 'largest capitulation' ever",
-      "url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
-      "source": "CNBC",
-      "when": "2026-12-04T13:45:39.000Z"
-    },
-    {
-      "title": "Sen. Kevin Cramer says Nvidia CEO Jensen Huang is 'too cozy' with China",
-      "url": "https://www.cnbc.com/2026/12/04/kevin-cramer-jensen-huang-china-chip-risks.html",
-      "source": "CNBC",
-      "when": "2026-12-04T13:39:52.000Z"
-    },
-    {
-      "title": "Bond yields are flashing the warning that preceded the 2008 crash and Japan's real-estate bust, says Bank of America strategist",
-      "url": "https://www.marketwatch.com/story/what-the-swarm-of-interest-rate-hikes-gathering-on-the-horizon-means-for-the-stock-market-right-now-27d9ca68?mod=mw_rss_topstories",
+      "title": "These 3 stocks look like strong bets in the thriving healthcare sector, a fund manager says",
+      "url": "https://www.marketwatch.com/story/3-stocks-of-small-cap-healthcare-innovators-selected-by-a-five-star-money-manager-4e6987d8?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "when": "2026-12-04T13:31:00.000Z"
+      "when": "2026-12-04T21:45:00.000Z"
     },
     {
-      "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
-      "url": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
-      "source": "CNBC",
-      "when": "2026-12-04T13:25:44.000Z"
+      "title": "Nvidia's stock slides as report says the company may miss its 10-Q filing deadline",
+      "url": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "when": "2026-12-04T21:44:00.000Z"
     },
     {
-      "title": "Why this venture capitalist is betting on a token for U.S. home prices",
-      "url": "https://www.cnbc.com/2026/12/04/why-this-venture-capitalist-is-betting-on-a-token-for-us-home-prices.html",
+      "title": "Junk bond yields top 18% as CCC stress grows. What it means for fund investors",
+      "url": "https://www.cnbc.com/2026/12/04/junk-bond-ccc-yields-bond-funds.html",
       "source": "CNBC",
-      "when": "2026-12-04T13:25:03.000Z"
+      "when": "2026-12-04T21:42:58.000Z"
+    },
+    {
+      "title": "Kazakh billionaire and chess chief hit with SEC fraud charges. His company's Nasdaq-listed stock is plunging.",
+      "url": "https://www.marketwatch.com/story/kazakh-billionaire-and-chess-chief-hit-with-sec-fraud-charges-his-companys-nasdaq-listed-stock-is-plunging-2b8c2589?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "when": "2026-12-04T21:41:00.000Z"
+    },
+    {
+      "title": "Nvidia, Oracle and other AI stocks fall as new questions emerge about OpenAI's finances",
+      "url": "https://www.marketwatch.com/story/nvidia-oracle-and-other-ai-stocks-fall-as-new-questions-emerge-about-openais-finances-b83d696a?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "when": "2026-12-04T21:30:00.000Z"
+    },
+    {
+      "title": "Bitcoin faces a race against time to prepare for quantum threat",
+      "url": "https://www.cnbc.com/2026/12/04/bitcoin-faces-a-race-against-time-to-prepare-for-quantum-threat.html",
+      "source": "CNBC",
+      "when": "2026-12-04T21:28:07.000Z"
+    },
+    {
+      "title": "Business leaders warn AI boom could be leaving Black Americans behind",
+      "url": "https://www.cnbc.com/2026/12/04/ai-black-workers-jobs.html",
+      "source": "CNBC",
+      "when": "2026-12-04T21:24:04.000Z"
+    },
+    {
+      "title": "The winners and losers of November's job market, in 3 charts",
+      "url": "https://www.marketwatch.com/story/the-winners-and-losers-of-novembers-job-market-in-3-charts-e8d929e5?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "when": "2026-12-04T21:21:00.000Z"
+    },
+    {
+      "title": "10-year Treasury yield slides after unexpected November decline in jobs",
+      "url": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html",
+      "source": "CNBC",
+      "when": "2026-12-04T21:11:46.000Z"
     }
   ],
   "errors": [
