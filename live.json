@@ -1,148 +1,148 @@
 {
-  "fetched": "2026-12-04T05:47:53.089Z",
-  "fetchedLabel": "Dec 4, 12:47 AM ET",
+  "fetched": "2026-12-04T14:33:04.039Z",
+  "fetchedLabel": "Dec 4, 9:33 AM ET",
   "quotes": [
     {
       "name": "S&P 500",
-      "value": "7,405.98",
-      "chg": "+223.20",
-      "pct": "+3.11%",
+      "value": "7,366.92",
+      "chg": "+69.43",
+      "pct": "+0.95%",
       "dir": "up"
     },
     {
       "name": "Nasdaq",
-      "value": "24,773.02",
-      "chg": "+1187.22",
-      "pct": "+5.03%",
+      "value": "24,506.70",
+      "chg": "+377.20",
+      "pct": "+1.56%",
       "dir": "up"
     },
     {
       "name": "Dow 30",
-      "value": "51,156.87",
-      "chg": "+973.92",
-      "pct": "+1.94%",
+      "value": "51,323.28",
+      "chg": "+548.34",
+      "pct": "+1.08%",
       "dir": "up"
     },
     {
       "name": "Russell 2000",
       "value": "2,778.70",
-      "chg": "+74.64",
-      "pct": "+2.76%",
+      "chg": "+28.40",
+      "pct": "+1.03%",
       "dir": "up"
     },
     {
       "name": "10Y Treasury",
-      "value": "5.08%",
-      "chg": "+0.23",
-      "pct": "+4.70%",
+      "value": "5.03%",
+      "chg": "+0.11",
+      "pct": "+2.17%",
       "dir": "up"
     },
     {
       "name": "Crude (WTI)",
-      "value": "$83.54",
-      "chg": "+1.14",
-      "pct": "+1.38%",
-      "dir": "up"
+      "value": "$82.33",
+      "chg": "-0.07",
+      "pct": "-0.08%",
+      "dir": "down"
     },
     {
       "name": "Gold",
-      "value": "$3,678.80",
-      "chg": "+13.00",
-      "pct": "+0.35%",
+      "value": "$3,732.00",
+      "chg": "+66.20",
+      "pct": "+1.81%",
       "dir": "up"
     },
     {
       "name": "VIX",
-      "value": "18.46",
-      "chg": "-5.35",
-      "pct": "-22.47%",
+      "value": "19.76",
+      "chg": "-2.20",
+      "pct": "-10.02%",
       "dir": "down"
     }
   ],
   "headlines": [
     {
-      "title": "India's central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
-      "url": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
+      "title": "Trump says he 'saw nothing criminal' in Huang's testimony, wants Congress to wrap hearings",
+      "url": "https://www.cnbc.com/2026/12/04/trump-jensen-huang-nvidia-china.html",
       "source": "CNBC",
-      "when": "2026-12-04T05:34:09.000Z"
+      "when": "2026-12-04T14:30:37.000Z"
     },
     {
-      "title": "Top Chinese golf courses shut abruptly in 'biggest scale' crackdown",
-      "url": "https://www.cnbc.com/2026/12/04/china-golf-course-shutdown.html",
+      "title": "Jobs market hits the brakes with 6,000 drop in November, clouding the picture for the Fed",
+      "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
       "source": "CNBC",
-      "when": "2026-12-04T05:17:33.000Z"
+      "when": "2026-12-04T14:29:04.000Z"
     },
     {
-      "title": "Traders are placing multimillion-dollar bets on a year-end stock market melt-up, Susquehanna says",
-      "url": "https://www.cnbc.com/2026/12/04/traders-bets-stock-market-gains-susquehanna.html",
-      "source": "CNBC",
-      "when": "2026-12-04T04:57:36.000Z"
-    },
-    {
-      "title": "U.S. lawmakers set to vote on shutting Chinese automakers out of American market",
-      "url": "https://www.cnbc.com/2026/12/03/china-automakers-byd-car-ban-congress-.html",
-      "source": "CNBC",
-      "when": "2026-12-04T03:51:41.000Z"
-    },
-    {
-      "title": "Moody's downgrades Nike on prolonged turnaround, weak cash flow",
-      "url": "https://www.cnbc.com/2026/12/04/moodys-nike-investment-rating-downgrade.html",
-      "source": "CNBC",
-      "when": "2026-12-04T02:48:30.000Z"
-    },
-    {
-      "title": "Anthropic is getting fast-tracked into the Nasdaq-100 just weeks after its market debut",
-      "url": "https://www.marketwatch.com/story/anthropic-is-getting-fast-tracked-into-the-nasdaq-100-just-weeks-after-its-market-debut-f235a13e?mod=mw_rss_topstories",
+      "title": "A new memory stock could soon be headed to the U.S. market",
+      "url": "https://www.marketwatch.com/story/a-new-memory-stock-could-soon-be-headed-to-the-u-s-market-4d6e875e?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "when": "2026-12-04T02:34:00.000Z"
+      "when": "2026-12-04T14:29:00.000Z"
     },
     {
-      "title": "Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
-      "url": "https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html",
+      "title": "Our top 10 things to watch in the stock market Friday",
+      "url": "https://www.cnbc.com/investingclub/2026/12/04/our-top-10-things-to-watch-in-the-stock-market-friday.html",
       "source": "CNBC",
-      "when": "2026-12-04T02:13:48.000Z"
+      "when": "2026-12-04T14:20:33.000Z"
     },
     {
-      "title": "Jensen Huang testimony shows national security commitment, Nvidia says",
-      "url": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-national-security.html",
-      "source": "CNBC",
-      "when": "2026-12-04T01:57:58.000Z"
-    },
-    {
-      "title": "Anthropic to join Nasdaq-100 Index under fast-entry rules for newly listed companies",
-      "url": "https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html",
-      "source": "CNBC",
-      "when": "2026-12-04T01:49:17.000Z"
-    },
-    {
-      "title": "'I'm appalled': Why were people so mean to this 66-year-old nurse with just $500 to her name?",
-      "url": "https://www.marketwatch.com/story/im-appalled-why-were-people-so-mean-to-this-66-year-old-nurse-with-just-500-to-her-name-e6feaf1b?mod=mw_rss_topstories",
+      "title": "'He wants to play golf': My husband broke his promise to retire by the ocean. Do I go to battle over this?",
+      "url": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "when": "2026-12-04T01:45:00.000Z"
+      "when": "2026-12-04T14:15:00.000Z"
     },
     {
-      "title": "Warren Buffett found 3 'magic beans' to grow your wealth. I find them invaluable.",
-      "url": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "when": "2026-12-04T01:30:00.000Z"
-    },
-    {
-      "title": "Tesla CEO Elon Musk warns of Cybercab risks: 'Taxi life is a hard life'",
-      "url": "https://www.cnbc.com/2026/12/03/tesla-ceo-elon-musk-warns-of-cybercab-risk-taxi-life-is-a-hard-life.html",
+      "title": "Deadline extended: Nominate a leader for the 2027 CNBC Changemakers list of women transforming business",
+      "url": "https://www.cnbc.com/2026/09/29/2027-cnbc-changemakers-nominate-leader-women-transforming-business.html",
       "source": "CNBC",
-      "when": "2026-12-04T00:38:44.000Z"
+      "when": "2026-12-04T14:00:32.000Z"
     },
     {
-      "title": "Nvidia's Jensen Huang is under fire and AI volatility is rising. Here's how exposed the S&P 500 really is.",
-      "url": "https://www.marketwatch.com/story/nvidias-jensen-huang-is-battling-to-defend-his-stewardship-over-the-ai-ecosystem-and-heres-how-exposed-the-s-p-500-really-is-d5330984?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "when": "2026-12-04T00:17:00.000Z"
+      "title": "Pathstone launches private aviation advisory as wealth managers broaden services for the ultra-rich",
+      "url": "https://www.cnbc.com/2026/12/04/pathstone-launches-private-aviation-advisory-for-ultra-rich-clients.html",
+      "source": "CNBC",
+      "when": "2026-12-04T14:00:02.000Z"
     },
     {
-      "title": "AI is fueling a cyberattack explosion. The cryptography finding is a 'major earthquake'",
+      "title": "The cyber industry's 'open secret': AI attacks are overwhelming the firms meant to stop them",
       "url": "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html",
       "source": "CNBC",
-      "when": "2026-12-03T23:47:56.000Z"
+      "when": "2026-12-04T13:58:13.000Z"
+    },
+    {
+      "title": "World economy's 'buffers wearing thin' as OECD warns AI sell-off could hamper global growth",
+      "url": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
+      "source": "CNBC",
+      "when": "2026-12-04T13:57:27.000Z"
+    },
+    {
+      "title": "Bitcoin flirts with breaking $50,000 mark after 'largest capitulation' ever",
+      "url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
+      "source": "CNBC",
+      "when": "2026-12-04T13:45:39.000Z"
+    },
+    {
+      "title": "Sen. Kevin Cramer says Nvidia CEO Jensen Huang is 'too cozy' with China",
+      "url": "https://www.cnbc.com/2026/12/04/kevin-cramer-jensen-huang-china-chip-risks.html",
+      "source": "CNBC",
+      "when": "2026-12-04T13:39:52.000Z"
+    },
+    {
+      "title": "Bond yields are flashing the warning that preceded the 2008 crash and Japan's real-estate bust, says Bank of America strategist",
+      "url": "https://www.marketwatch.com/story/what-the-swarm-of-interest-rate-hikes-gathering-on-the-horizon-means-for-the-stock-market-right-now-27d9ca68?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "when": "2026-12-04T13:31:00.000Z"
+    },
+    {
+      "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
+      "url": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
+      "source": "CNBC",
+      "when": "2026-12-04T13:25:44.000Z"
+    },
+    {
+      "title": "Why this venture capitalist is betting on a token for U.S. home prices",
+      "url": "https://www.cnbc.com/2026/12/04/why-this-venture-capitalist-is-betting-on-a-token-for-us-home-prices.html",
+      "source": "CNBC",
+      "when": "2026-12-04T13:25:03.000Z"
     }
   ],
   "errors": [
