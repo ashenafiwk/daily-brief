@@ -1,6 +1,6 @@
 {
-  "fetched": "2026-12-06T02:38:34.271Z",
-  "fetchedLabel": "Dec 5, 9:38 PM ET",
+  "fetched": "2026-12-06T11:36:14.697Z",
+  "fetchedLabel": "Dec 6, 6:36 AM ET",
   "quotes": [
     {
       "name": "S&P 500",
@@ -40,15 +40,15 @@
     {
       "name": "Crude (WTI)",
       "value": "$83.15",
-      "chg": "+0.75",
-      "pct": "+0.91%",
-      "dir": "up"
+      "chg": "-3.26",
+      "pct": "-3.77%",
+      "dir": "down"
     },
     {
       "name": "Gold",
       "value": "$3,783.30",
-      "chg": "+117.50",
-      "pct": "+3.21%",
+      "chg": "+155.60",
+      "pct": "+4.29%",
       "dir": "up"
     },
     {
@@ -61,6 +61,18 @@
   ],
   "headlines": [
     {
+      "title": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
+      "url": "https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html",
+      "source": "CNBC",
+      "when": "2026-12-06T10:24:14.000Z"
+    },
+    {
+      "title": "From drugmakers to IVF clinics, cyberattacks put sensitive patient data at risk",
+      "url": "https://www.cnbc.com/2026/12/06/cyber-attacks-health-pharma-patients.html",
+      "source": "CNBC",
+      "when": "2026-12-06T06:00:01.000Z"
+    },
+    {
       "title": "Jensen Huang's Senate performance was revealing — but not because of his answers",
       "url": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
       "source": "MarketWatch",
@@ -71,6 +83,12 @@
       "url": "https://www.cnbc.com/2026/12/05/nidal-hasan-executed-firing-squad-fort-hood.html",
       "source": "CNBC",
       "when": "2026-12-05T21:33:46.000Z"
+    },
+    {
+      "title": "Nvidia's 10-Q delay adds to investor anxiety over Huang testimony",
+      "url": "https://www.cnbc.com/2026/12/05/nvidia-10-q-delay-investors.html",
+      "source": "CNBC",
+      "when": "2026-12-05T21:18:36.000Z"
     },
     {
       "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
@@ -125,24 +143,6 @@
       "url": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "when": "2026-12-05T16:01:00.000Z"
-    },
-    {
-      "title": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
-      "url": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html",
-      "source": "CNBC",
-      "when": "2026-12-05T15:23:35.000Z"
-    },
-    {
-      "title": "Trump names Michael Waltz as White House press secretary",
-      "url": "https://www.cnbc.com/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html",
-      "source": "CNBC",
-      "when": "2026-12-05T15:01:02.000Z"
-    },
-    {
-      "title": "I told my cousin he had 'over $250' in unclaimed funds—it was nearly $30,000. Now my passion is reuniting people with their mis...",
-      "url": "https://www.cnbc.com/2026/12/05/unclaimed-money-state-databases.html",
-      "source": "CNBC",
-      "when": "2026-12-05T15:00:01.000Z"
     }
   ],
   "errors": [
