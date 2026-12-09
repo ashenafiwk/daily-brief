@@ -1,148 +1,148 @@
 {
-  "fetched": "2026-12-09T07:51:29.505Z",
-  "fetchedLabel": "Dec 9, 2:51 AM ET",
+  "fetched": "2026-12-09T23:14:25.015Z",
+  "fetchedLabel": "Dec 9, 6:14 PM ET",
   "quotes": [
     {
       "name": "S&P 500",
-      "value": "7,257.08",
-      "chg": "-147.12",
-      "pct": "-1.99%",
+      "value": "7,258.07",
+      "chg": "-143.19",
+      "pct": "-1.93%",
       "dir": "down"
     },
     {
       "name": "Nasdaq",
-      "value": "24,026.11",
-      "chg": "-773.94",
-      "pct": "-3.12%",
+      "value": "24,063.38",
+      "chg": "-625.63",
+      "pct": "-2.53%",
       "dir": "down"
     },
     {
       "name": "Dow 30",
-      "value": "50,738.80",
-      "chg": "-196.53",
-      "pct": "-0.39%",
+      "value": "50,735.17",
+      "chg": "-522.15",
+      "pct": "-1.02%",
       "dir": "down"
     },
     {
       "name": "Russell 2000",
-      "value": "2,716.50",
-      "chg": "-49.57",
-      "pct": "-1.79%",
+      "value": "2,734.85",
+      "chg": "-46.39",
+      "pct": "-1.67%",
       "dir": "down"
     },
     {
       "name": "10Y Treasury",
-      "value": "5.00%",
-      "chg": "-0.07",
-      "pct": "-1.42%",
+      "value": "4.94%",
+      "chg": "-0.14",
+      "pct": "-2.74%",
       "dir": "down"
     },
     {
       "name": "Crude (WTI)",
-      "value": "$82.73",
-      "chg": "-0.42",
-      "pct": "-0.51%",
+      "value": "$82.26",
+      "chg": "-0.89",
+      "pct": "-1.07%",
       "dir": "down"
     },
     {
       "name": "Gold",
-      "value": "$3,789.40",
-      "chg": "+6.10",
-      "pct": "+0.16%",
+      "value": "$3,849.60",
+      "chg": "+66.30",
+      "pct": "+1.75%",
       "dir": "up"
     },
     {
       "name": "VIX",
-      "value": "21.83",
-      "chg": "+3.45",
-      "pct": "+18.77%",
+      "value": "20.73",
+      "chg": "+2.27",
+      "pct": "+12.30%",
       "dir": "up"
     }
   ],
   "headlines": [
     {
-      "title": "Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions",
-      "url": "https://www.cnbc.com/2026/12/09/iran-trump-war-oil-hormuz.html",
+      "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
+      "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
       "source": "CNBC",
-      "when": "2026-12-09T06:24:15.000Z"
+      "when": "2026-12-09T23:12:12.000Z"
     },
     {
-      "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
-      "url": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
+      "title": "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others",
+      "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
       "source": "CNBC",
-      "when": "2026-12-09T06:03:11.000Z"
+      "when": "2026-12-09T23:08:58.000Z"
     },
     {
-      "title": "Israel is one vote away from a post-Netanyahu era. Here's what could change",
-      "url": "https://www.cnbc.com/2026/12/09/israel-eisenkot-government-policy.html",
+      "title": "House advances bill to curb congressional stock trading, with few legislative days left",
+      "url": "https://www.cnbc.com/2026/12/09/congressional-stock-trading-ban-vote.html",
       "source": "CNBC",
-      "when": "2026-12-09T06:00:01.000Z"
+      "when": "2026-12-09T23:07:43.000Z"
     },
     {
-      "title": "China's inflation boost is losing steam as economists warn of return to producer deflation next year",
-      "url": "https://www.cnbc.com/2026/12/09/china-inflation-consumer-demand-producer-prices-.html",
-      "source": "CNBC",
-      "when": "2026-12-09T04:59:38.000Z"
-    },
-    {
-      "title": "Megaspeed executives reportedly linked to China spy agency as U.S. brings chip-diversion charges",
-      "url": "https://www.cnbc.com/2026/12/09/megaspeed-nvidia-china-spy-chip-diversion.html",
-      "source": "CNBC",
-      "when": "2026-12-09T04:12:45.000Z"
-    },
-    {
-      "title": "How to stop money anxiety from ruining your holidays",
-      "url": "https://www.marketwatch.com/story/how-to-stop-money-anxiety-from-ruining-your-holidays-without-ignoring-your-finances-b76bae95?mod=mw_rss_topstories",
+      "title": "Nvidia warns of stock volatility and investor lawsuits as it finally files its 10-Q",
+      "url": "https://www.marketwatch.com/story/nvidia-warns-of-stock-volatility-and-investor-lawsuits-as-it-finally-files-its-10-q-470f8667?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "when": "2026-12-09T04:08:00.000Z"
+      "when": "2026-12-09T23:03:00.000Z"
     },
     {
-      "title": "Samsung shares fall after $14.5 billion Modexus buyout deal to expand AI cooling business",
-      "url": "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html",
+      "title": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors",
+      "url": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html",
       "source": "CNBC",
-      "when": "2026-12-09T03:58:35.000Z"
+      "when": "2026-12-09T22:59:12.000Z"
     },
     {
-      "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
-      "url": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
-      "source": "CNBC",
-      "when": "2026-12-09T03:22:14.000Z"
-    },
-    {
-      "title": "Trump aide Natalie Harp emailed Fed board members to demand interest-rate cuts",
-      "url": "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html",
-      "source": "CNBC",
-      "when": "2026-12-09T03:01:08.000Z"
-    },
-    {
-      "title": "My wife and I have $4 million in a traditional 401(k) after 50 years of marriage. How do we avoid a huge tax bill?",
-      "url": "https://www.marketwatch.com/story/we-have-4-million-in-a-traditional-401-k-after-50-years-of-marriage-do-we-face-astronomical-taxes-013b38b6?mod=mw_rss_topstories",
+      "title": "Jensen Huang's Nvidia pay is now just $1 — while his fellow executives get big bonuses if they stay on",
+      "url": "https://www.marketwatch.com/story/jensen-huangs-nvidia-pay-is-now-just-1-while-his-fellow-executives-get-big-bonuses-if-they-stay-on-67d227d6?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "when": "2026-12-09T02:30:00.000Z"
+      "when": "2026-12-09T22:52:00.000Z"
     },
     {
-      "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
-      "url": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html",
-      "source": "CNBC",
-      "when": "2026-12-09T02:19:47.000Z"
-    },
-    {
-      "title": "'We live on a pension and Social Security': My wife and I are financially secure, but we're afraid to touch our nest egg. What'...",
-      "url": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
+      "title": "Microsoft's stock just had its worst day since June. Here's why.",
+      "url": "https://www.marketwatch.com/story/microsofts-stock-is-having-its-worst-day-since-february-heres-why-41bf5b16?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "when": "2026-12-09T02:15:00.000Z"
+      "when": "2026-12-09T22:38:00.000Z"
     },
     {
-      "title": "Lululemon is staring down yet another reset: 'Our beloved icons became stale'",
-      "url": "https://www.marketwatch.com/story/lululemon-has-gotten-off-to-a-tough-start-this-holiday-season-3b2fee56?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "when": "2026-12-09T01:03:00.000Z"
-    },
-    {
-      "title": "ChatGPT generated graphic and violent scenarios for Tumbler Ridge mass shooter: Court filing",
-      "url": "https://www.cnbc.com/2026/12/08/chatgpt-tumbler-ridge-shooter.html",
+      "title": "Rivian details new Anthropic Claude AI integration and Tesla-like driving technologies",
+      "url": "https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html",
       "source": "CNBC",
-      "when": "2026-12-09T00:43:18.000Z"
+      "when": "2026-12-09T22:35:23.000Z"
+    },
+    {
+      "title": "More dads are using paternity leave to save their families thousands of dollars — but they still have to win the 'boss lottery'",
+      "url": "https://www.marketwatch.com/story/dads-are-using-paternity-leave-to-save-their-families-thousands-of-dollars-but-its-still-a-boss-lottery-d7eabe58?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "when": "2026-12-09T22:33:00.000Z"
+    },
+    {
+      "title": "House passes bill to ban Chinese vehicles in the U.S. through at least 2042",
+      "url": "https://www.cnbc.com/2026/12/09/connected-vehicle-security-act-china-cars.html",
+      "source": "CNBC",
+      "when": "2026-12-09T22:31:30.000Z"
+    },
+    {
+      "title": "DoubleLine's Gundlach warns of 'classic signs of credit deterioration' as Fed points to more rate hikes ahead",
+      "url": "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html",
+      "source": "CNBC",
+      "when": "2026-12-09T22:31:06.000Z"
+    },
+    {
+      "title": "The Fed just raised rates for the second time in four months. Why it may take 3 more hikes to tame inflation.",
+      "url": "https://www.marketwatch.com/story/the-fed-brings-a-knife-to-the-inflation-fight-it-sees-as-many-as-three-rate-hikes-next-year-28d1ed87?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "when": "2026-12-09T22:27:00.000Z"
+    },
+    {
+      "title": "Your boss is buying lunch. Is it rude to order a $54 lobster salad?",
+      "url": "https://www.marketwatch.com/story/your-boss-is-buying-lunch-is-it-rude-to-order-a-54-lobster-salad-f3842a30?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "when": "2026-12-09T22:27:00.000Z"
+    },
+    {
+      "title": "Why 23/5 trading won't kill the stock market's most profitable day-trading strategy",
+      "url": "https://www.marketwatch.com/story/why-23-5-trading-wont-kill-the-stock-markets-most-profitable-day-trading-strategy-3bf84483?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "when": "2026-12-09T22:27:00.000Z"
     }
   ],
   "errors": [
