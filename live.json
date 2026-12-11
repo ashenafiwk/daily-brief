@@ -1,148 +1,148 @@
 {
-  "fetched": "2026-12-11T04:40:30.758Z",
-  "fetchedLabel": "Dec 10, 11:40 PM ET",
+  "fetched": "2026-12-11T21:48:17.511Z",
+  "fetchedLabel": "Dec 11, 4:48 PM ET",
   "quotes": [
     {
       "name": "S&P 500",
-      "value": "7,046.57",
-      "chg": "-359.41",
-      "pct": "-4.85%",
+      "value": "7,066.17",
+      "chg": "-230.90",
+      "pct": "-3.16%",
       "dir": "down"
     },
     {
       "name": "Nasdaq",
-      "value": "23,334.34",
-      "chg": "-1438.68",
-      "pct": "-5.81%",
+      "value": "23,587.96",
+      "chg": "-598.82",
+      "pct": "-2.48%",
       "dir": "down"
     },
     {
       "name": "Dow 30",
-      "value": "49,148.60",
-      "chg": "-2008.27",
-      "pct": "-3.93%",
+      "value": "48,993.88",
+      "chg": "-1766.91",
+      "pct": "-3.48%",
       "dir": "down"
     },
     {
       "name": "Russell 2000",
-      "value": "2,653.03",
-      "chg": "-125.67",
-      "pct": "-4.52%",
+      "value": "2,646.16",
+      "chg": "-126.75",
+      "pct": "-4.57%",
       "dir": "down"
     },
     {
       "name": "10Y Treasury",
-      "value": "4.93%",
-      "chg": "-0.09",
-      "pct": "-1.85%",
+      "value": "4.88%",
+      "chg": "-0.12",
+      "pct": "-2.42%",
       "dir": "down"
     },
     {
       "name": "Crude (WTI)",
-      "value": "$79.91",
-      "chg": "-1.68",
-      "pct": "-2.06%",
+      "value": "$76.93",
+      "chg": "-4.66",
+      "pct": "-5.71%",
       "dir": "down"
     },
     {
       "name": "Gold",
-      "value": "$3,671.40",
-      "chg": "-113.40",
-      "pct": "-3.00%",
+      "value": "$3,752.60",
+      "chg": "-32.20",
+      "pct": "-0.85%",
       "dir": "down"
     },
     {
       "name": "VIX",
-      "value": "26.23",
-      "chg": "+4.56",
-      "pct": "+21.04%",
-      "dir": "up"
+      "value": "23.25",
+      "chg": "-0.01",
+      "pct": "-0.04%",
+      "dir": "down"
     }
   ],
   "headlines": [
     {
-      "title": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
-      "url": "https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html",
+      "title": "Supreme Court to weigh dispute over Trump-appointed prosecutors in New York, Nevada",
+      "url": "https://www.cnbc.com/2026/12/11/supreme-court-trump-prosecutors-doj-new-york-nevada.html",
       "source": "CNBC",
-      "when": "2026-12-11T01:35:49.000Z"
+      "when": "2026-12-11T21:46:27.000Z"
     },
     {
-      "title": "Costco keeps its comeback alive, and we're raising our price target after a solid quarter",
-      "url": "https://www.cnbc.com/investingclub/2026/12/10/costco-keeps-its-comeback-alive-and-were-raising-our-price-target-after-a-solid-quarter.html",
+      "title": "Principal outage: What to know as millions of customers can't access 401(k)s",
+      "url": "https://www.cnbc.com/2026/12/09/principal-outage-account-access.html",
       "source": "CNBC",
-      "when": "2026-12-11T01:16:12.000Z"
+      "when": "2026-12-11T21:42:31.000Z"
     },
     {
-      "title": "Costco CEO says panic buying amid tech outages boosted sales, including of $1,300 massage chairs",
-      "url": "https://www.cnbc.com/2026/12/10/costco-ceo-says-panic-buying-amid-tech-outages-boosted-sales-including-of-1300-massage-chairs.html",
+      "title": "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider",
+      "url": "https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html",
       "source": "CNBC",
-      "when": "2026-12-11T00:56:16.000Z"
+      "when": "2026-12-11T21:41:41.000Z"
     },
     {
-      "title": "White House, Lisa Cook lawyer clash over evidence sharing as clock ticks before hearing",
-      "url": "https://www.cnbc.com/2026/12/10/lisa-cook-fed-trump-committee-hearing-evidence.html",
-      "source": "CNBC",
-      "when": "2026-12-11T00:22:24.000Z"
-    },
-    {
-      "title": "GameStop's stock drops 13% after the company proposes more than doubling its share count",
-      "url": "https://www.marketwatch.com/story/gamestops-stock-drops-13-after-the-company-floats-more-than-double-its-share-count-430e37df?mod=mw_rss_topstories",
+      "title": "The 10-year Treasury yield is falling fast in December as investors flip between relief and fear",
+      "url": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-falling-fast-in-december-as-investors-flip-between-relief-and-fear-c25de9fb?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "when": "2026-12-11T00:16:00.000Z"
+      "when": "2026-12-11T21:41:00.000Z"
     },
     {
-      "title": "Cramer's lightning round: Buy Nextpower",
-      "url": "https://www.cnbc.com/2026/12/10/cramers-lightning-round-buy-nextpower.html",
-      "source": "CNBC",
-      "when": "2026-12-10T23:50:58.000Z"
-    },
-    {
-      "title": "Jim Cramer explains what drove Thursday's sell-off — and why he sees a buying opportunity",
-      "url": "https://www.cnbc.com/2026/12/10/cramer-what-drove-thursdays-sell-off-and-why-he-sees-an-opportunity.html",
-      "source": "CNBC",
-      "when": "2026-12-10T23:43:37.000Z"
-    },
-    {
-      "title": "Costco says it's using tariff refunds to cut prices on steaks and coffee, but the benefits could be running out",
-      "url": "https://www.marketwatch.com/story/costco-says-its-using-tariff-refunds-to-cut-prices-on-steaks-and-coffee-but-the-benefits-could-be-running-out-9269682d?mod=mw_rss_topstories",
+      "title": "COVID cases are spiking as a new 'perijove' variant looks 'primed to infect more people'",
+      "url": "https://www.marketwatch.com/story/covid-cases-are-rising-with-a-new-variant-thats-primed-to-infect-more-people-f2464007?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "when": "2026-12-10T23:32:00.000Z"
+      "when": "2026-12-11T21:29:00.000Z"
     },
     {
-      "title": "Trump cyber director nominee Kirsten Davies says threat level greatest in 'history'",
-      "url": "https://www.cnbc.com/2026/12/10/trump-cyber-nominee-kirsten-davies-ai-threat-level.html",
+      "title": "Daylight saving push jeopardizes government funding deal",
+      "url": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html",
       "source": "CNBC",
-      "when": "2026-12-10T23:09:59.000Z"
+      "when": "2026-12-11T21:10:38.000Z"
     },
     {
-      "title": "U.S. consumer prices dip in November, but annual rate still 3.7%",
-      "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
+      "title": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don't let this happen to you.",
+      "url": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "when": "2026-12-11T21:00:00.000Z"
+    },
+    {
+      "title": "Congress looks poised to avert a government shutdown — but get ready for more budget battles next year",
+      "url": "https://www.marketwatch.com/story/congress-looks-poised-to-avert-a-government-shutdown-but-get-ready-for-more-budget-battles-next-year-d05192e5?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "when": "2026-12-11T20:59:00.000Z"
+    },
+    {
+      "title": "Is the money in my 401(k) safe? What to know as Principal Financial locks people out of their retirement accounts.",
+      "url": "https://www.marketwatch.com/story/is-the-money-in-my-401-k-safe-what-to-know-as-principal-financial-locks-people-out-of-their-retirement-accounts-2af5770d?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "when": "2026-12-11T20:56:00.000Z"
+    },
+    {
+      "title": "My wife and I bought a beach house in Orange County 15 years ago. Here's why I regret it.",
+      "url": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "when": "2026-12-11T20:45:00.000Z"
+    },
+    {
+      "title": "The 5 most-traded S&P 500 stocks during overnight hours since 23/5 trading began",
+      "url": "https://www.marketwatch.com/story/the-5-most-traded-s-p-500-stocks-during-overnight-hours-since-23-5-trading-began-8f11cc07?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "when": "2026-12-11T20:43:00.000Z"
+    },
+    {
+      "title": "Government stock-trading ban tops voters' priorities as corruption concerns grip U.S.: CNBC survey",
+      "url": "https://www.cnbc.com/2026/12/11/government-stock-trading-ban-cnbc-survey.html",
       "source": "CNBC",
-      "when": "2026-12-10T22:57:36.000Z"
+      "when": "2026-12-11T20:37:45.000Z"
     },
     {
-      "title": "Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing",
-      "url": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
+      "title": "Nvidia's Jensen Huang frustrates Congress again. Is there a way Washington can oust him?",
+      "url": "https://www.marketwatch.com/story/nvidias-jensen-huang-frustrates-congress-again-is-there-a-way-washington-can-oust-him-b0961b00?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "when": "2026-12-11T20:31:00.000Z"
+    },
+    {
+      "title": "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue",
+      "url": "https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html",
       "source": "CNBC",
-      "when": "2026-12-10T22:53:34.000Z"
-    },
-    {
-      "title": "Clearing out my parents' house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?",
-      "url": "https://www.marketwatch.com/story/clearing-out-my-parents-house-was-a-legal-nightmare-how-can-i-downsize-without-putting-my-children-through-the-same-ordeal-6537d804?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "when": "2026-12-10T22:45:00.000Z"
-    },
-    {
-      "title": "Nvidia has lost nearly $1 trillion in market cap since Jensen Huang's return",
-      "url": "https://www.marketwatch.com/story/nvidia-has-lost-nearly-1-trillion-in-market-cap-since-jensen-huangs-return-61f70ce4?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "when": "2026-12-10T22:41:00.000Z"
-    },
-    {
-      "title": "Private equity in your 401(k)? Trump says yes. Warren Buffett said no.",
-      "url": "https://www.marketwatch.com/story/private-equity-in-your-401-k-trump-says-yes-warren-buffett-said-no-e6565327?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "when": "2026-12-10T22:26:00.000Z"
+      "when": "2026-12-11T20:23:20.000Z"
     }
   ],
   "errors": [
