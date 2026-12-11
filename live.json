@@ -1,148 +1,148 @@
 {
-  "fetched": "2026-12-10T11:28:41.294Z",
-  "fetchedLabel": "Dec 10, 6:28 AM ET",
+  "fetched": "2026-12-11T04:40:30.758Z",
+  "fetchedLabel": "Dec 10, 11:40 PM ET",
   "quotes": [
     {
       "name": "S&P 500",
-      "value": "7,258.07",
-      "chg": "-143.19",
-      "pct": "-1.93%",
+      "value": "7,046.57",
+      "chg": "-359.41",
+      "pct": "-4.85%",
       "dir": "down"
     },
     {
       "name": "Nasdaq",
-      "value": "24,063.38",
-      "chg": "-625.63",
-      "pct": "-2.53%",
+      "value": "23,334.34",
+      "chg": "-1438.68",
+      "pct": "-5.81%",
       "dir": "down"
     },
     {
       "name": "Dow 30",
-      "value": "50,735.17",
-      "chg": "-522.15",
-      "pct": "-1.02%",
+      "value": "49,148.60",
+      "chg": "-2008.27",
+      "pct": "-3.93%",
       "dir": "down"
     },
     {
       "name": "Russell 2000",
-      "value": "2,734.86",
-      "chg": "-46.38",
-      "pct": "-1.67%",
+      "value": "2,653.03",
+      "chg": "-125.67",
+      "pct": "-4.52%",
       "dir": "down"
     },
     {
       "name": "10Y Treasury",
-      "value": "4.94%",
-      "chg": "-0.14",
-      "pct": "-2.74%",
+      "value": "4.93%",
+      "chg": "-0.09",
+      "pct": "-1.85%",
       "dir": "down"
     },
     {
       "name": "Crude (WTI)",
-      "value": "$82.24",
-      "chg": "+0.65",
-      "pct": "+0.80%",
-      "dir": "up"
+      "value": "$79.91",
+      "chg": "-1.68",
+      "pct": "-2.06%",
+      "dir": "down"
     },
     {
       "name": "Gold",
-      "value": "$3,806.40",
-      "chg": "+21.60",
-      "pct": "+0.57%",
-      "dir": "up"
+      "value": "$3,671.40",
+      "chg": "-113.40",
+      "pct": "-3.00%",
+      "dir": "down"
     },
     {
       "name": "VIX",
-      "value": "21.19",
-      "chg": "-0.48",
-      "pct": "-2.22%",
-      "dir": "down"
+      "value": "26.23",
+      "chg": "+4.56",
+      "pct": "+21.04%",
+      "dir": "up"
     }
   ],
   "headlines": [
     {
-      "title": "Putin pledges to beef up defense of Kaliningrad exclave in annual televised news conference",
-      "url": "https://www.cnbc.com/2026/12/10/russia-putin-annual-news-conference-ukraine-war.html",
-      "source": "CNBC",
-      "when": "2026-12-10T11:15:20.000Z"
-    },
-    {
-      "title": "Assassin's Creed maker Ubisoft jumps 17% as Tencent pledges to help refinance its debt",
-      "url": "https://www.cnbc.com/2026/12/10/assassins-creed-maker-ubisoft.html",
-      "source": "CNBC",
-      "when": "2026-12-10T11:09:20.000Z"
-    },
-    {
-      "title": "A $44.6 billion AI deal with Anthropic is on the line as Nvidia-backed Nscale pauses data-center construction",
-      "url": "https://www.marketwatch.com/story/a-44-6-billion-ai-deal-with-anthropic-is-on-the-line-as-nvidia-backed-nscale-pauses-data-center-construction-b6d114e1?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "when": "2026-12-10T11:06:00.000Z"
-    },
-    {
-      "title": "Gold has plunged a third from its record high. Why Morgan Stanley and the World Gold Council still see potential for a rebound.",
-      "url": "https://www.marketwatch.com/story/gold-has-plunged-a-third-from-its-record-high-why-morgan-stanley-and-the-world-gold-council-still-see-potential-for-a-rebound-d8cd1536?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "when": "2026-12-10T10:42:00.000Z"
-    },
-    {
-      "title": "'I work full-time': I'm 69, have a $4,000-a-month income and $146,000 in debt. How do I recover?",
-      "url": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "when": "2026-12-10T10:16:00.000Z"
-    },
-    {
-      "title": "One more rate hike, two or three? Wall Street economists split after Kevin Warsh's Fed press conference.",
-      "url": "https://www.marketwatch.com/story/one-more-rate-hike-two-or-three-wall-street-economists-split-after-kevin-warshs-fed-press-conference-516939e6?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "when": "2026-12-10T10:09:00.000Z"
-    },
-    {
-      "title": "Historic Gilded Age mansion on the Upper East Side, once owned by Pierre Cartier, is on the market for $65 million",
-      "url": "https://www.marketwatch.com/story/historic-gilded-age-mansion-on-the-upper-east-side-once-owned-by-pierre-cartier-is-on-the-market-for-65-million-7d2922f1?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "when": "2026-12-10T10:03:00.000Z"
-    },
-    {
-      "title": "Is AI finally catching up to Photoshop? Adobe's weak 2027 revenue outlook sends the stock tumbling.",
-      "url": "https://www.marketwatch.com/story/adobes-stock-falls-as-weak-outlook-adds-to-the-software-sectors-gloom-601a0774?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "when": "2026-12-10T10:02:00.000Z"
-    },
-    {
-      "title": "Gold is heading for its worst year since 2013 with market looking for a bottom",
-      "url": "https://www.cnbc.com/2026/12/10/gold-price-outlook-2027.html",
-      "source": "CNBC",
-      "when": "2026-12-10T09:51:53.000Z"
-    },
-    {
-      "title": "Broadcom's stock rises as the chip maker expects revenue to double — as analyst says SpaceX is mystery client",
-      "url": "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "when": "2026-12-10T09:28:00.000Z"
-    },
-    {
-      "title": "Rubio says Zelenskyy 'ungrateful' to Trump, offers grim view of talks to end Russia-Ukraine war",
-      "url": "https://www.cnbc.com/2026/12/10/rubio-zelenskyy-ukraine-war-peace-talks.html",
-      "source": "CNBC",
-      "when": "2026-12-10T09:16:23.000Z"
-    },
-    {
-      "title": "Nipah virus kills five in India, puts nearly 700 in quarantine — what makes it so deadly?",
-      "url": "https://www.cnbc.com/2026/12/10/nipah-virus-india-death-quarantine.html",
-      "source": "CNBC",
-      "when": "2026-12-10T07:55:47.000Z"
-    },
-    {
       "title": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
       "url": "https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html",
       "source": "CNBC",
-      "when": "2026-12-10T07:24:51.000Z"
+      "when": "2026-12-11T01:35:49.000Z"
     },
     {
-      "title": "Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips",
-      "url": "https://www.cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html",
+      "title": "Costco keeps its comeback alive, and we're raising our price target after a solid quarter",
+      "url": "https://www.cnbc.com/investingclub/2026/12/10/costco-keeps-its-comeback-alive-and-were-raising-our-price-target-after-a-solid-quarter.html",
       "source": "CNBC",
-      "when": "2026-12-10T07:18:01.000Z"
+      "when": "2026-12-11T01:16:12.000Z"
+    },
+    {
+      "title": "Costco CEO says panic buying amid tech outages boosted sales, including of $1,300 massage chairs",
+      "url": "https://www.cnbc.com/2026/12/10/costco-ceo-says-panic-buying-amid-tech-outages-boosted-sales-including-of-1300-massage-chairs.html",
+      "source": "CNBC",
+      "when": "2026-12-11T00:56:16.000Z"
+    },
+    {
+      "title": "White House, Lisa Cook lawyer clash over evidence sharing as clock ticks before hearing",
+      "url": "https://www.cnbc.com/2026/12/10/lisa-cook-fed-trump-committee-hearing-evidence.html",
+      "source": "CNBC",
+      "when": "2026-12-11T00:22:24.000Z"
+    },
+    {
+      "title": "GameStop's stock drops 13% after the company proposes more than doubling its share count",
+      "url": "https://www.marketwatch.com/story/gamestops-stock-drops-13-after-the-company-floats-more-than-double-its-share-count-430e37df?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "when": "2026-12-11T00:16:00.000Z"
+    },
+    {
+      "title": "Cramer's lightning round: Buy Nextpower",
+      "url": "https://www.cnbc.com/2026/12/10/cramers-lightning-round-buy-nextpower.html",
+      "source": "CNBC",
+      "when": "2026-12-10T23:50:58.000Z"
+    },
+    {
+      "title": "Jim Cramer explains what drove Thursday's sell-off — and why he sees a buying opportunity",
+      "url": "https://www.cnbc.com/2026/12/10/cramer-what-drove-thursdays-sell-off-and-why-he-sees-an-opportunity.html",
+      "source": "CNBC",
+      "when": "2026-12-10T23:43:37.000Z"
+    },
+    {
+      "title": "Costco says it's using tariff refunds to cut prices on steaks and coffee, but the benefits could be running out",
+      "url": "https://www.marketwatch.com/story/costco-says-its-using-tariff-refunds-to-cut-prices-on-steaks-and-coffee-but-the-benefits-could-be-running-out-9269682d?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "when": "2026-12-10T23:32:00.000Z"
+    },
+    {
+      "title": "Trump cyber director nominee Kirsten Davies says threat level greatest in 'history'",
+      "url": "https://www.cnbc.com/2026/12/10/trump-cyber-nominee-kirsten-davies-ai-threat-level.html",
+      "source": "CNBC",
+      "when": "2026-12-10T23:09:59.000Z"
+    },
+    {
+      "title": "U.S. consumer prices dip in November, but annual rate still 3.7%",
+      "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
+      "source": "CNBC",
+      "when": "2026-12-10T22:57:36.000Z"
+    },
+    {
+      "title": "Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing",
+      "url": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
+      "source": "CNBC",
+      "when": "2026-12-10T22:53:34.000Z"
+    },
+    {
+      "title": "Clearing out my parents' house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?",
+      "url": "https://www.marketwatch.com/story/clearing-out-my-parents-house-was-a-legal-nightmare-how-can-i-downsize-without-putting-my-children-through-the-same-ordeal-6537d804?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "when": "2026-12-10T22:45:00.000Z"
+    },
+    {
+      "title": "Nvidia has lost nearly $1 trillion in market cap since Jensen Huang's return",
+      "url": "https://www.marketwatch.com/story/nvidia-has-lost-nearly-1-trillion-in-market-cap-since-jensen-huangs-return-61f70ce4?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "when": "2026-12-10T22:41:00.000Z"
+    },
+    {
+      "title": "Private equity in your 401(k)? Trump says yes. Warren Buffett said no.",
+      "url": "https://www.marketwatch.com/story/private-equity-in-your-401-k-trump-says-yes-warren-buffett-said-no-e6565327?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "when": "2026-12-10T22:26:00.000Z"
     }
   ],
   "errors": [
