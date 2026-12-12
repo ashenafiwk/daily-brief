@@ -1,6 +1,6 @@
 {
-  "fetched": "2026-12-11T21:48:17.511Z",
-  "fetchedLabel": "Dec 11, 4:48 PM ET",
+  "fetched": "2026-12-12T11:46:04.000Z",
+  "fetchedLabel": "Dec 12, 6:46 AM ET",
   "quotes": [
     {
       "name": "S&P 500",
@@ -39,16 +39,16 @@
     },
     {
       "name": "Crude (WTI)",
-      "value": "$76.93",
-      "chg": "-4.66",
-      "pct": "-5.71%",
+      "value": "$77.20",
+      "chg": "-4.39",
+      "pct": "-5.38%",
       "dir": "down"
     },
     {
       "name": "Gold",
-      "value": "$3,752.60",
-      "chg": "-32.20",
-      "pct": "-0.85%",
+      "value": "$3,743.70",
+      "chg": "-41.10",
+      "pct": "-1.09%",
       "dir": "down"
     },
     {
@@ -61,88 +61,88 @@
   ],
   "headlines": [
     {
-      "title": "Supreme Court to weigh dispute over Trump-appointed prosecutors in New York, Nevada",
-      "url": "https://www.cnbc.com/2026/12/11/supreme-court-trump-prosecutors-doj-new-york-nevada.html",
+      "title": "A pro-business mayor is shaking up France's presidential race",
+      "url": "https://www.cnbc.com/2026/12/12/david-lisnard-cannes-mayor-france-election-le-pen.html",
       "source": "CNBC",
-      "when": "2026-12-11T21:46:27.000Z"
+      "when": "2026-12-12T11:17:34.000Z"
     },
     {
-      "title": "Principal outage: What to know as millions of customers can't access 401(k)s",
-      "url": "https://www.cnbc.com/2026/12/09/principal-outage-account-access.html",
+      "title": "Europe is betting on homegrown energy startups to power its AI ambitions",
+      "url": "https://www.cnbc.com/2026/12/12/-europe-energy-startups-ai-power-demand.html",
       "source": "CNBC",
-      "when": "2026-12-11T21:42:31.000Z"
-    },
-    {
-      "title": "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider",
-      "url": "https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html",
-      "source": "CNBC",
-      "when": "2026-12-11T21:41:41.000Z"
-    },
-    {
-      "title": "The 10-year Treasury yield is falling fast in December as investors flip between relief and fear",
-      "url": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-falling-fast-in-december-as-investors-flip-between-relief-and-fear-c25de9fb?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "when": "2026-12-11T21:41:00.000Z"
-    },
-    {
-      "title": "COVID cases are spiking as a new 'perijove' variant looks 'primed to infect more people'",
-      "url": "https://www.marketwatch.com/story/covid-cases-are-rising-with-a-new-variant-thats-primed-to-infect-more-people-f2464007?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "when": "2026-12-11T21:29:00.000Z"
-    },
-    {
-      "title": "Daylight saving push jeopardizes government funding deal",
-      "url": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html",
-      "source": "CNBC",
-      "when": "2026-12-11T21:10:38.000Z"
+      "when": "2026-12-12T06:00:01.000Z"
     },
     {
       "title": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don't let this happen to you.",
       "url": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "when": "2026-12-11T21:00:00.000Z"
+      "when": "2026-12-12T02:30:00.000Z"
     },
     {
-      "title": "Congress looks poised to avert a government shutdown — but get ready for more budget battles next year",
-      "url": "https://www.marketwatch.com/story/congress-looks-poised-to-avert-a-government-shutdown-but-get-ready-for-more-budget-battles-next-year-d05192e5?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "when": "2026-12-11T20:59:00.000Z"
+      "title": "Senate passes funding bill, averting government shutdown with hours to spare",
+      "url": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html",
+      "source": "CNBC",
+      "when": "2026-12-12T02:05:02.000Z"
     },
     {
-      "title": "Is the money in my 401(k) safe? What to know as Principal Financial locks people out of their retirement accounts.",
-      "url": "https://www.marketwatch.com/story/is-the-money-in-my-401-k-safe-what-to-know-as-principal-financial-locks-people-out-of-their-retirement-accounts-2af5770d?mod=mw_rss_topstories",
+      "title": "'I work full time': I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
+      "url": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "when": "2026-12-11T20:56:00.000Z"
+      "when": "2026-12-12T02:01:00.000Z"
     },
     {
       "title": "My wife and I bought a beach house in Orange County 15 years ago. Here's why I regret it.",
       "url": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "when": "2026-12-11T20:45:00.000Z"
+      "when": "2026-12-12T01:31:00.000Z"
+    },
+    {
+      "title": "Netflix's World Cup deal shows it's getting serious about sports, but analysts question the payoff",
+      "url": "https://www.marketwatch.com/story/netflixs-world-cup-deal-shows-its-getting-serious-about-sports-but-analysts-question-the-payoff-7070ba76?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "when": "2026-12-12T01:02:00.000Z"
+    },
+    {
+      "title": "Supreme Court to weigh dispute over Trump-appointed prosecutors in New York, Nevada",
+      "url": "https://www.cnbc.com/2026/12/11/supreme-court-trump-prosecutors-doj-new-york-nevada.html",
+      "source": "CNBC",
+      "when": "2026-12-12T00:45:12.000Z"
+    },
+    {
+      "title": "Netflix outbids Amazon, Fox-Univision for U.S. rights to 2030 and 2034 World Cups",
+      "url": "https://www.cnbc.com/2026/12/11/netflix-outbids-amazon-fox-univision-for-us-rights-to-2030-2034-world-cups.html",
+      "source": "CNBC",
+      "when": "2026-12-11T23:39:15.000Z"
+    },
+    {
+      "title": "19 stocks that were up at least 5% as the S&P 500 sank this week",
+      "url": "https://www.marketwatch.com/story/19-stocks-that-were-up-at-least-5-as-the-s-p-500-sank-this-week-db4f894e?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "when": "2026-12-11T22:33:00.000Z"
+    },
+    {
+      "title": "Trump's role in Huang return draws increased scrutiny as Nvidia crisis deepens",
+      "url": "https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html",
+      "source": "CNBC",
+      "when": "2026-12-11T22:29:18.000Z"
+    },
+    {
+      "title": "Nvidia is changing the way it supplies its new chips. Here's what that could mean for revenue.",
+      "url": "https://www.marketwatch.com/story/nvidia-is-changing-the-way-it-supplies-its-new-chips-heres-what-that-could-mean-for-revenue-08c2ddaa?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "when": "2026-12-11T22:27:00.000Z"
+    },
+    {
+      "title": "Principal Financial's stock tumbles as Wall Street wakes up to cyber incident locking thousands of employees from their 401(k) ...",
+      "url": "https://www.marketwatch.com/story/principal-financial-stock-tumbles-as-wall-street-wakes-up-to-cyber-incident-that-is-locking-thousands-of-employees-from-their-401-k-plans-3fbba9ad?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "when": "2026-12-11T22:23:00.000Z"
     },
     {
       "title": "The 5 most-traded S&P 500 stocks during overnight hours since 23/5 trading began",
       "url": "https://www.marketwatch.com/story/the-5-most-traded-s-p-500-stocks-during-overnight-hours-since-23-5-trading-began-8f11cc07?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "when": "2026-12-11T20:43:00.000Z"
-    },
-    {
-      "title": "Government stock-trading ban tops voters' priorities as corruption concerns grip U.S.: CNBC survey",
-      "url": "https://www.cnbc.com/2026/12/11/government-stock-trading-ban-cnbc-survey.html",
-      "source": "CNBC",
-      "when": "2026-12-11T20:37:45.000Z"
-    },
-    {
-      "title": "Nvidia's Jensen Huang frustrates Congress again. Is there a way Washington can oust him?",
-      "url": "https://www.marketwatch.com/story/nvidias-jensen-huang-frustrates-congress-again-is-there-a-way-washington-can-oust-him-b0961b00?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "when": "2026-12-11T20:31:00.000Z"
-    },
-    {
-      "title": "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue",
-      "url": "https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html",
-      "source": "CNBC",
-      "when": "2026-12-11T20:23:20.000Z"
+      "when": "2026-12-11T22:08:00.000Z"
     }
   ],
   "errors": [
