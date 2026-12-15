@@ -1,148 +1,148 @@
 {
-  "fetched": "2026-12-14T08:42:27.767Z",
-  "fetchedLabel": "Dec 14, 3:42 AM ET",
+  "fetched": "2026-12-15T06:22:07.091Z",
+  "fetchedLabel": "Dec 15, 1:22 AM ET",
   "quotes": [
     {
       "name": "S&P 500",
-      "value": "7,066.17",
-      "chg": "-230.90",
-      "pct": "-3.16%",
+      "value": "6,984.58",
+      "chg": "-237.96",
+      "pct": "-3.29%",
       "dir": "down"
     },
     {
       "name": "Nasdaq",
-      "value": "23,587.96",
-      "chg": "-598.82",
-      "pct": "-2.48%",
+      "value": "23,308.75",
+      "chg": "-517.29",
+      "pct": "-2.17%",
       "dir": "down"
     },
     {
       "name": "Dow 30",
-      "value": "48,993.88",
-      "chg": "-1766.91",
-      "pct": "-3.48%",
+      "value": "48,499.55",
+      "chg": "-1921.06",
+      "pct": "-3.81%",
       "dir": "down"
     },
     {
       "name": "Russell 2000",
-      "value": "2,646.16",
-      "chg": "-126.75",
-      "pct": "-4.57%",
+      "value": "2,620.58",
+      "chg": "-104.68",
+      "pct": "-3.84%",
       "dir": "down"
     },
     {
       "name": "10Y Treasury",
-      "value": "4.88%",
-      "chg": "-0.12",
-      "pct": "-2.42%",
+      "value": "4.86%",
+      "chg": "-0.14",
+      "pct": "-2.90%",
       "dir": "down"
     },
     {
       "name": "Crude (WTI)",
-      "value": "$77.83",
-      "chg": "-4.18",
-      "pct": "-5.10%",
+      "value": "$77.85",
+      "chg": "-4.06",
+      "pct": "-4.96%",
       "dir": "down"
     },
     {
       "name": "Gold",
-      "value": "$3,713.60",
-      "chg": "-88.20",
-      "pct": "-2.32%",
+      "value": "$3,714.90",
+      "chg": "-30.90",
+      "pct": "-0.82%",
       "dir": "down"
     },
     {
       "name": "VIX",
-      "value": "22.82",
-      "chg": "+0.99",
-      "pct": "+4.54%",
+      "value": "24.61",
+      "chg": "+2.78",
+      "pct": "+12.73%",
       "dir": "up"
     }
   ],
   "headlines": [
     {
-      "title": "UK says it's 'almost certain' Russia was behind energy cyberattack",
-      "url": "https://www.cnbc.com/2026/12/14/uk-cyberattack-russia-energy.html",
+      "title": "Nvidia shares erase all gains since Jensen Huang returned as CEO",
+      "url": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html",
       "source": "CNBC",
-      "when": "2026-12-14T08:22:43.000Z"
+      "when": "2026-12-15T05:37:05.000Z"
     },
     {
-      "title": "Microsoft president warns lack of public trust could hold back AI innovation",
-      "url": "https://www.cnbc.com/2026/12/14/microsoft-ai-safety-public-trust.html",
+      "title": "G20 meeting tests a U.S.-China relationship that looks likely to deteriorate further",
+      "url": "https://www.cnbc.com/2026/12/15/trump-xi-g20-miami-us-china-trade-truce.html",
       "source": "CNBC",
-      "when": "2026-12-14T07:36:31.000Z"
+      "when": "2026-12-15T05:34:32.000Z"
     },
     {
-      "title": "Nvidia should do the chip sector a favor and cut its guidance, analyst says as peers slash earnings estimates",
-      "url": "https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html",
+      "title": "Trump touts $500 billion India trade deal as 'one of the biggest ever.' Here are 3 big takeaways",
+      "url": "https://www.cnbc.com/2026/12/15/india-us-trade-g20-trump-modi.html",
       "source": "CNBC",
-      "when": "2026-12-14T06:49:05.000Z"
+      "when": "2026-12-15T05:03:54.000Z"
     },
     {
-      "title": "India's largest airline cancels hundreds of flights amid global Microsoft outage",
-      "url": "https://www.cnbc.com/2026/12/14/india-indigo-flights-cancelled-microsoft-outage.html",
+      "title": "CNBC's The China Connection newsletter: Trump and Xi haven't solved the rare earths problem",
+      "url": "https://www.cnbc.com/2026/12/14/cnbcs-the-china-connection-newsletter-trump-and-xi-havent-solved-the-rare-earths-problem.html",
       "source": "CNBC",
-      "when": "2026-12-14T06:45:07.000Z"
+      "when": "2026-12-15T04:43:03.000Z"
     },
     {
-      "title": "Meta outage disrupts Instagram, Facebook and WhatsApp",
-      "url": "https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html",
+      "title": "China's economy shows continued weakness in November as key economic indicators disappoint",
+      "url": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html",
       "source": "CNBC",
-      "when": "2026-12-14T06:41:02.000Z"
+      "when": "2026-12-15T03:30:00.000Z"
     },
     {
-      "title": "Trump says India-U.S. deal is 'very close' after Modi's Canada, EU trade wins",
-      "url": "https://www.cnbc.com/2026/12/14/trump-g20-tariffs-india-canada-trade.html",
+      "title": "Read the email threatening to end the Lakers' TV deal",
+      "url": "https://www.cnbc.com/2026/12/14/read-the-email-threatening-to-end-the-lakers-tv-deal.html",
       "source": "CNBC",
-      "when": "2026-12-14T06:27:40.000Z"
+      "when": "2026-12-15T03:17:51.000Z"
     },
     {
-      "title": "'Finish it all up': Trump says U.S. could go on the 'offensive' against Iran",
-      "url": "https://www.cnbc.com/2026/12/14/trump-iran-war-hormuz-oil-.html",
-      "source": "CNBC",
-      "when": "2026-12-14T04:25:20.000Z"
-    },
-    {
-      "title": "Boeing unveils order for up to 20 jets on the eve of U.S.-Vietnam trade pact",
-      "url": "https://www.cnbc.com/2026/12/14/boeing-777x-jet-order-us-vietnam.html",
-      "source": "CNBC",
-      "when": "2026-12-14T03:13:05.000Z"
-    },
-    {
-      "title": "South Korea's president tells CNBC now may be the 'cheapest time' to buy the country's stocks",
-      "url": "https://www.cnbc.com/2026/12/13/south-korea-president-stocks-cheap.html",
-      "source": "CNBC",
-      "when": "2026-12-13T23:00:01.000Z"
-    },
-    {
-      "title": "South Korean president tells CNBC he backs nuclear talks with North, reaffirms denuclearization goal",
-      "url": "https://www.cnbc.com/2026/12/13/south-korea-president-nuclear-talks-north.html",
-      "source": "CNBC",
-      "when": "2026-12-13T23:00:01.000Z"
-    },
-    {
-      "title": "Fed's Warsh may not be able to avoid the Cook case much longer",
-      "url": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
-      "source": "CNBC",
-      "when": "2026-12-13T22:47:31.000Z"
-    },
-    {
-      "title": "U.S. disputes Iran's claim that five oil tankers hit mines and caught fire in the Strait of Hormuz",
-      "url": "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html",
-      "source": "CNBC",
-      "when": "2026-12-13T21:13:06.000Z"
-    },
-    {
-      "title": "'I work full time': I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
-      "url": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
+      "title": "My late mother promised me her jewelry 10 years ago. Now my sister wants proof it's mine. What can I do?",
+      "url": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "when": "2026-12-13T18:15:00.000Z"
+      "when": "2026-12-15T02:15:00.000Z"
     },
     {
-      "title": "My wife and I bought a beach house in Orange County 15 years ago. Here's why I regret it.",
-      "url": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
+      "title": "'I'm so stressed': My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who's right?",
+      "url": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "when": "2026-12-13T18:00:00.000Z"
+      "when": "2026-12-15T01:15:00.000Z"
+    },
+    {
+      "title": "Warren Buffett left 99% of his estate to charity, but that's not the most surprising part",
+      "url": "https://www.marketwatch.com/story/warren-buffett-left-99-of-his-estate-to-charity-but-thats-not-the-most-surprising-part-2a0eff6b?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "when": "2026-12-15T01:00:00.000Z"
+    },
+    {
+      "title": "Cloudflare CEO: AI will make the internet safer, but expect some disruption first",
+      "url": "https://www.cnbc.com/2026/12/14/cloudflare-ceo-ai-will-make-the-internet-safer-but-expect-some-disruption-first.html",
+      "source": "CNBC",
+      "when": "2026-12-15T00:30:14.000Z"
+    },
+    {
+      "title": "Why Oracle's earnings beat could bring good news for the AI trade",
+      "url": "https://www.marketwatch.com/story/why-oracles-earnings-beat-could-bring-good-news-for-the-ai-trade-43988288?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "when": "2026-12-15T00:07:00.000Z"
+    },
+    {
+      "title": "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
+      "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
+      "source": "CNBC",
+      "when": "2026-12-14T23:51:05.000Z"
+    },
+    {
+      "title": "Trump Media shareholders approve merger with cash-strapped nuclear fusion company",
+      "url": "https://www.cnbc.com/2026/12/14/trump-media-tae-technologies-nuclear-fusion-merger.html",
+      "source": "CNBC",
+      "when": "2026-12-14T23:29:10.000Z"
+    },
+    {
+      "title": "Judge dismisses criminal leak case against James Comey",
+      "url": "https://www.cnbc.com/2026/12/14/james-comey-doj-leak-case-dismissed.html",
+      "source": "CNBC",
+      "when": "2026-12-14T22:42:01.000Z"
     }
   ],
   "errors": [
