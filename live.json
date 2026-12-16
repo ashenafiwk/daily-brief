@@ -1,148 +1,148 @@
 {
-  "fetched": "2026-12-15T06:22:07.091Z",
-  "fetchedLabel": "Dec 15, 1:22 AM ET",
+  "fetched": "2026-12-16T02:33:36.464Z",
+  "fetchedLabel": "Dec 15, 9:33 PM ET",
   "quotes": [
     {
       "name": "S&P 500",
-      "value": "6,984.58",
-      "chg": "-237.96",
-      "pct": "-3.29%",
+      "value": "6,893.46",
+      "chg": "-363.62",
+      "pct": "-5.01%",
       "dir": "down"
     },
     {
       "name": "Nasdaq",
-      "value": "23,308.75",
-      "chg": "-517.29",
-      "pct": "-2.17%",
+      "value": "23,106.43",
+      "chg": "-919.68",
+      "pct": "-3.83%",
       "dir": "down"
     },
     {
       "name": "Dow 30",
-      "value": "48,499.55",
-      "chg": "-1921.06",
-      "pct": "-3.81%",
+      "value": "47,713.51",
+      "chg": "-3025.29",
+      "pct": "-5.96%",
       "dir": "down"
     },
     {
       "name": "Russell 2000",
-      "value": "2,620.58",
-      "chg": "-104.68",
-      "pct": "-3.84%",
+      "value": "2,585.55",
+      "chg": "-130.94",
+      "pct": "-4.82%",
       "dir": "down"
     },
     {
       "name": "10Y Treasury",
-      "value": "4.86%",
-      "chg": "-0.14",
-      "pct": "-2.90%",
+      "value": "4.84%",
+      "chg": "-0.10",
+      "pct": "-1.99%",
       "dir": "down"
     },
     {
       "name": "Crude (WTI)",
-      "value": "$77.85",
-      "chg": "-4.06",
-      "pct": "-4.96%",
+      "value": "$76.23",
+      "chg": "-5.68",
+      "pct": "-6.93%",
       "dir": "down"
     },
     {
       "name": "Gold",
-      "value": "$3,714.90",
-      "chg": "-30.90",
-      "pct": "-0.82%",
+      "value": "$3,695.40",
+      "chg": "-50.40",
+      "pct": "-1.35%",
       "dir": "down"
     },
     {
       "name": "VIX",
-      "value": "24.61",
-      "chg": "+2.78",
-      "pct": "+12.73%",
+      "value": "25.40",
+      "chg": "+4.67",
+      "pct": "+22.53%",
       "dir": "up"
     }
   ],
   "headlines": [
     {
-      "title": "Nvidia shares erase all gains since Jensen Huang returned as CEO",
-      "url": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html",
-      "source": "CNBC",
-      "when": "2026-12-15T05:37:05.000Z"
-    },
-    {
-      "title": "G20 meeting tests a U.S.-China relationship that looks likely to deteriorate further",
-      "url": "https://www.cnbc.com/2026/12/15/trump-xi-g20-miami-us-china-trade-truce.html",
-      "source": "CNBC",
-      "when": "2026-12-15T05:34:32.000Z"
-    },
-    {
-      "title": "Trump touts $500 billion India trade deal as 'one of the biggest ever.' Here are 3 big takeaways",
-      "url": "https://www.cnbc.com/2026/12/15/india-us-trade-g20-trump-modi.html",
-      "source": "CNBC",
-      "when": "2026-12-15T05:03:54.000Z"
-    },
-    {
-      "title": "CNBC's The China Connection newsletter: Trump and Xi haven't solved the rare earths problem",
-      "url": "https://www.cnbc.com/2026/12/14/cnbcs-the-china-connection-newsletter-trump-and-xi-havent-solved-the-rare-earths-problem.html",
-      "source": "CNBC",
-      "when": "2026-12-15T04:43:03.000Z"
-    },
-    {
-      "title": "China's economy shows continued weakness in November as key economic indicators disappoint",
-      "url": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html",
-      "source": "CNBC",
-      "when": "2026-12-15T03:30:00.000Z"
-    },
-    {
-      "title": "Read the email threatening to end the Lakers' TV deal",
-      "url": "https://www.cnbc.com/2026/12/14/read-the-email-threatening-to-end-the-lakers-tv-deal.html",
-      "source": "CNBC",
-      "when": "2026-12-15T03:17:51.000Z"
-    },
-    {
-      "title": "My late mother promised me her jewelry 10 years ago. Now my sister wants proof it's mine. What can I do?",
-      "url": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
+      "title": "'We'll never run out of money': My husband and I are retired with $3 million. Why do I feel guilty about our success?",
+      "url": "https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "when": "2026-12-15T02:15:00.000Z"
+      "when": "2026-12-16T02:15:00.000Z"
+    },
+    {
+      "title": "Warren Buffett left 99% of his estate to charity — but that's not even the most surprising part of his will",
+      "url": "https://www.marketwatch.com/story/warren-buffett-left-99-of-his-estate-to-charity-but-thats-not-the-most-surprising-part-2a0eff6b?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "when": "2026-12-16T02:00:00.000Z"
+    },
+    {
+      "title": "Nvidia's stock has officially shed 50% in less than 50 trading days: 'We think it will be hard for a while'",
+      "url": "https://www.marketwatch.com/story/nvidias-stock-has-officially-shed-50-in-less-than-50-trading-days-we-think-it-will-be-hard-for-a-while-781ee437?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "when": "2026-12-16T01:35:00.000Z"
+    },
+    {
+      "title": "Japan exports growth in November sharply misses estimates, imports overshoot expectations",
+      "url": "https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html",
+      "source": "CNBC",
+      "when": "2026-12-16T01:30:39.000Z"
+    },
+    {
+      "title": "Border Patrol agent charged with murder of Alex Pretti in Minneapolis",
+      "url": "https://www.cnbc.com/2026/12/15/alex-pretti-murder-dhs-jesus-ochoa-minneapolis.html",
+      "source": "CNBC",
+      "when": "2026-12-16T01:16:48.000Z"
+    },
+    {
+      "title": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
+      "url": "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html",
+      "source": "CNBC",
+      "when": "2026-12-16T01:14:13.000Z"
     },
     {
       "title": "'I'm so stressed': My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who's right?",
       "url": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "when": "2026-12-15T01:15:00.000Z"
+      "when": "2026-12-16T00:15:00.000Z"
     },
     {
-      "title": "Warren Buffett left 99% of his estate to charity, but that's not the most surprising part",
-      "url": "https://www.marketwatch.com/story/warren-buffett-left-99-of-his-estate-to-charity-but-thats-not-the-most-surprising-part-2a0eff6b?mod=mw_rss_topstories",
+      "title": "OpenAI's Altman, Brockman try to shape DC's AI regulation push",
+      "url": "https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html",
+      "source": "CNBC",
+      "when": "2026-12-15T23:41:39.000Z"
+    },
+    {
+      "title": "Starbucks CEO says the coffee giant's turnaround is gaining steam",
+      "url": "https://www.cnbc.com/2026/12/15/starbucks-ceo-says-the-coffee-giants-turnaround-is-gaining-steam.html",
+      "source": "CNBC",
+      "when": "2026-12-15T23:30:07.000Z"
+    },
+    {
+      "title": "What the Uncle Nearest case teaches founders about telling investors the truth",
+      "url": "https://www.cnbc.com/make-it/2026/12/15/what-the-uncle-nearest-case-teaches-founders-about-telling-investors-the-truth.html",
+      "source": "CNBC",
+      "when": "2026-12-15T23:05:19.000Z"
+    },
+    {
+      "title": "Warren Buffett's will: Radical transparency or TMI?",
+      "url": "https://www.marketwatch.com/story/warren-buffetts-will-radical-transparency-or-tmi-453164b0?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "when": "2026-12-15T01:00:00.000Z"
+      "when": "2026-12-15T22:48:00.000Z"
     },
     {
-      "title": "Cloudflare CEO: AI will make the internet safer, but expect some disruption first",
-      "url": "https://www.cnbc.com/2026/12/14/cloudflare-ceo-ai-will-make-the-internet-safer-but-expect-some-disruption-first.html",
-      "source": "CNBC",
-      "when": "2026-12-15T00:30:14.000Z"
-    },
-    {
-      "title": "Why Oracle's earnings beat could bring good news for the AI trade",
-      "url": "https://www.marketwatch.com/story/why-oracles-earnings-beat-could-bring-good-news-for-the-ai-trade-43988288?mod=mw_rss_topstories",
+      "title": "Principal Financial's 401(k) plans are back online following cybersecurity outage",
+      "url": "https://www.marketwatch.com/story/principal-financials-401-k-plans-are-back-online-following-cybersecurity-outage-e7fa4735?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "when": "2026-12-15T00:07:00.000Z"
+      "when": "2026-12-15T22:30:00.000Z"
     },
     {
-      "title": "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
-      "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
+      "title": "Kalshi asks Supreme Court to send rulings on sports contracts back to appeals courts",
+      "url": "https://www.cnbc.com/2026/12/15/kalshi-asks-supreme-court-to-send-rulings-on-sports-contracts-back-to-appeals-courts.html",
       "source": "CNBC",
-      "when": "2026-12-14T23:51:05.000Z"
+      "when": "2026-12-15T22:25:03.000Z"
     },
     {
-      "title": "Trump Media shareholders approve merger with cash-strapped nuclear fusion company",
-      "url": "https://www.cnbc.com/2026/12/14/trump-media-tae-technologies-nuclear-fusion-merger.html",
+      "title": "SEC gives WisdomTree 'no-action' blessing for tokenization of core U.S. stock market index ETF",
+      "url": "https://www.cnbc.com/2026/12/15/wisdomtree-tokenized-etf-sec-no-action-letter.html",
       "source": "CNBC",
-      "when": "2026-12-14T23:29:10.000Z"
-    },
-    {
-      "title": "Judge dismisses criminal leak case against James Comey",
-      "url": "https://www.cnbc.com/2026/12/14/james-comey-doj-leak-case-dismissed.html",
-      "source": "CNBC",
-      "when": "2026-12-14T22:42:01.000Z"
+      "when": "2026-12-15T22:12:47.000Z"
     }
   ],
   "errors": [
