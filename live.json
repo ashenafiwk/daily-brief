@@ -1,6 +1,6 @@
 {
-  "fetched": "2026-12-16T22:17:18.328Z",
-  "fetchedLabel": "Dec 16, 5:17 PM ET",
+  "fetched": "2026-12-17T02:42:14.834Z",
+  "fetchedLabel": "Dec 16, 9:42 PM ET",
   "quotes": [
     {
       "name": "S&P 500",
@@ -39,16 +39,16 @@
     },
     {
       "name": "Crude (WTI)",
-      "value": "$78.72",
-      "chg": "+1.52",
-      "pct": "+1.97%",
+      "value": "$79.48",
+      "chg": "+2.28",
+      "pct": "+2.95%",
       "dir": "up"
     },
     {
       "name": "Gold",
-      "value": "$3,676.50",
-      "chg": "-67.20",
-      "pct": "-1.80%",
+      "value": "$3,693.80",
+      "chg": "-49.90",
+      "pct": "-1.33%",
       "dir": "down"
     },
     {
@@ -61,88 +61,88 @@
   ],
   "headlines": [
     {
-      "title": "Charles Schwab's Thinkorswim trading platform experiencing outage",
-      "url": "https://www.cnbc.com/2026/12/16/charles-schwab-thinkorswim-trading-platform-issue.html",
+      "title": "Beyond the hype: The race to bring robots into everyday life in Asia",
+      "url": "https://www.cnbc.com/2026/12/17/humanoid-robots-ai-china.html",
       "source": "CNBC",
-      "when": "2026-12-16T22:11:21.000Z"
-    },
-    {
-      "title": "Micron's earnings report is expected to show major growth — but Wall Street is jittery",
-      "url": "https://www.marketwatch.com/story/microns-earnings-report-is-expected-to-show-major-growth-but-wall-street-is-jittery-beea1707?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "when": "2026-12-16T21:54:00.000Z"
-    },
-    {
-      "title": "For the first time since 1941, the S&P 500 is on pace to book losses in each of the final four months of a year",
-      "url": "https://www.marketwatch.com/story/for-the-first-time-since-1941-the-s-p-500-is-on-pace-to-book-losses-in-each-of-the-final-four-months-of-a-year-55e93c38?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "when": "2026-12-16T21:41:00.000Z"
-    },
-    {
-      "title": "Uber snaps record losing streak as robotaxi pressure drags on the stock",
-      "url": "https://www.cnbc.com/2026/12/16/uber-stock-robotaxi-pressures.html",
-      "source": "CNBC",
-      "when": "2026-12-16T21:37:47.000Z"
+      "when": "2026-12-17T02:09:37.000Z"
     },
     {
       "title": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
       "url": "https://www.cnbc.com/2026/12/16/dr-mehmet-oz-trump-medicare-jpmorgan-stock-ethics-disclosure.html",
       "source": "CNBC",
-      "when": "2026-12-16T21:29:28.000Z"
+      "when": "2026-12-17T01:39:29.000Z"
     },
     {
-      "title": "Kalshi traders give nearly 50% odds that bitcoin hits $25,000 before $100,000",
-      "url": "https://www.cnbc.com/2026/12/16/nearly-50percent-odds-that-bitcoin-hits-25000-before-100000-per-kalshi-.html",
+      "title": "U.S. and South Korean officials reject claims Washington wanted a piece of Samsung",
+      "url": "https://www.cnbc.com/2026/12/17/samsung-stake-us-korea-denial.html",
       "source": "CNBC",
-      "when": "2026-12-16T21:18:51.000Z"
-    },
-    {
-      "title": "Howard Lutnick will testify Thursday. He's already started answering questions",
-      "url": "https://www.cnbc.com/2026/12/16/howard-lutnick-testimony-senate-nvidia-chips.html",
-      "source": "CNBC",
-      "when": "2026-12-16T21:15:47.000Z"
+      "when": "2026-12-17T01:34:16.000Z"
     },
     {
       "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
       "url": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "when": "2026-12-16T21:15:00.000Z"
+      "when": "2026-12-17T01:30:00.000Z"
     },
     {
-      "title": "These hardware stocks look like the safest bets in an 'AI doomsday' scenario, analyst says",
-      "url": "https://www.marketwatch.com/story/these-hardware-stocks-look-like-the-safest-bets-in-an-ai-doomsday-scenario-analyst-says-2f9760a1?mod=mw_rss_topstories",
+      "title": "Microsoft and Amazon join Trump's voluntary AI safety pact",
+      "url": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
+      "source": "CNBC",
+      "when": "2026-12-17T01:22:57.000Z"
+    },
+    {
+      "title": "Kalshi traders give nearly 50% odds that bitcoin hits $25,000 before $100,000",
+      "url": "https://www.cnbc.com/2026/12/16/nearly-50percent-odds-that-bitcoin-hits-25000-before-100000-per-kalshi-.html",
+      "source": "CNBC",
+      "when": "2026-12-17T01:16:01.000Z"
+    },
+    {
+      "title": "My wife and I bought a beach house in Orange County 15 years ago. Here's why I regret it.",
+      "url": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "when": "2026-12-16T21:13:00.000Z"
+      "when": "2026-12-17T01:16:00.000Z"
     },
     {
-      "title": "Disney's ABC renews 'Jimmy Kimmel Live!' for one year",
-      "url": "https://www.cnbc.com/2026/12/16/abc-jimmy-kimmel-contract-renewal.html",
-      "source": "CNBC",
-      "when": "2026-12-16T21:00:15.000Z"
-    },
-    {
-      "title": "'I'm so stressed': My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who's right?",
-      "url": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "when": "2026-12-16T21:00:00.000Z"
-    },
-    {
-      "title": "Options Action: A massive trade just happened in Anthropic",
-      "url": "https://www.cnbc.com/2026/12/16/a-massive-trade-just-happened-in-anthropic-watch-options-action-live.html",
-      "source": "CNBC",
-      "when": "2026-12-16T20:56:25.000Z"
-    },
-    {
-      "title": "Apple announces $8.5 billion deal with Micron for memory",
-      "url": "https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html",
-      "source": "CNBC",
-      "when": "2026-12-16T20:48:55.000Z"
-    },
-    {
-      "title": "'We want to avoid costly mistakes': My son will receive a $300,000 settlement. How does he protect it from the IRS?",
+      "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
       "url": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "when": "2026-12-16T20:46:00.000Z"
+      "when": "2026-12-17T01:15:00.000Z"
+    },
+    {
+      "title": "Inside India newsletter: Trump wants a Boeing boom in India. Its airlines may not be ready",
+      "url": "https://www.cnbc.com/2026/12/17/trump-boeing-airbus-india-aviation-.html",
+      "source": "CNBC",
+      "when": "2026-12-17T01:14:18.000Z"
+    },
+    {
+      "title": "Senate passes bill banning Chinese automakers in U.S. through at least 2042",
+      "url": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
+      "source": "CNBC",
+      "when": "2026-12-17T00:52:38.000Z"
+    },
+    {
+      "title": "Europe's major central banks poised to follow the Fed with year-end rate hikes",
+      "url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
+      "source": "CNBC",
+      "when": "2026-12-17T00:01:01.000Z"
+    },
+    {
+      "title": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
+      "url": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html",
+      "source": "CNBC",
+      "when": "2026-12-16T23:48:39.000Z"
+    },
+    {
+      "title": "'We were basically flying blind' — Schwab customers bristle as popular Thinkorswim desktop platform hit with outage",
+      "url": "https://www.marketwatch.com/story/we-were-basically-flying-blind-schwab-customers-bristle-as-popular-thinkorswim-desktop-platform-hit-with-outage-ee7b726a?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "when": "2026-12-16T23:27:00.000Z"
+    },
+    {
+      "title": "Gov. Abbott looks to cement his legacy with TSMC's $22 billion Texas buildout plan",
+      "url": "https://www.cnbc.com/2026/12/16/abbott-cements-legacy-with-tsmcs-22-billion-texas-expansion-plan.html",
+      "source": "CNBC",
+      "when": "2026-12-16T23:18:14.000Z"
     }
   ],
   "errors": [
