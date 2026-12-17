@@ -1,6 +1,6 @@
 {
-  "fetched": "2026-12-17T02:42:14.834Z",
-  "fetchedLabel": "Dec 16, 9:42 PM ET",
+  "fetched": "2026-12-17T09:27:54.431Z",
+  "fetchedLabel": "Dec 17, 4:27 AM ET",
   "quotes": [
     {
       "name": "S&P 500",
@@ -39,32 +39,68 @@
     },
     {
       "name": "Crude (WTI)",
-      "value": "$79.48",
-      "chg": "+2.28",
-      "pct": "+2.95%",
+      "value": "$79.44",
+      "chg": "+1.92",
+      "pct": "+2.48%",
       "dir": "up"
     },
     {
       "name": "Gold",
-      "value": "$3,693.80",
-      "chg": "-49.90",
-      "pct": "-1.33%",
-      "dir": "down"
+      "value": "$3,698.80",
+      "chg": "+9.20",
+      "pct": "+0.25%",
+      "dir": "up"
     },
     {
       "name": "VIX",
-      "value": "23.77",
-      "chg": "-2.46",
-      "pct": "-9.38%",
+      "value": "22.24",
+      "chg": "-1.01",
+      "pct": "-4.34%",
       "dir": "down"
     }
   ],
   "headlines": [
     {
+      "title": "Modi's mega trade deals could turn India into a $2 trillion export powerhouse",
+      "url": "https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html",
+      "source": "CNBC",
+      "when": "2026-12-17T08:56:23.000Z"
+    },
+    {
+      "title": "ExxonMobil invests $14.5 billion in Papua New Guinea as the country eyes Asian energy market",
+      "url": "https://www.cnbc.com/2026/12/17/exxonmobil-papua-new-guinea-lng-asia.html",
+      "source": "CNBC",
+      "when": "2026-12-17T08:01:06.000Z"
+    },
+    {
+      "title": "Trump vetoes Epstein files bill ahead of midnight deadline, House plans override vote",
+      "url": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html",
+      "source": "CNBC",
+      "when": "2026-12-17T07:29:23.000Z"
+    },
+    {
+      "title": "Wall Street is growing wary of AI debt. Here's what it will still finance",
+      "url": "https://www.cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html",
+      "source": "CNBC",
+      "when": "2026-12-17T06:00:01.000Z"
+    },
+    {
+      "title": "Small businesses are betting against their own losses. Here's how it could pay off",
+      "url": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
+      "source": "CNBC",
+      "when": "2026-12-17T05:07:40.000Z"
+    },
+    {
+      "title": "Singapore non-oil exports growth plunges in November, missing expectations by a wide margin",
+      "url": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html",
+      "source": "CNBC",
+      "when": "2026-12-17T03:52:12.000Z"
+    },
+    {
       "title": "Beyond the hype: The race to bring robots into everyday life in Asia",
       "url": "https://www.cnbc.com/2026/12/17/humanoid-robots-ai-china.html",
       "source": "CNBC",
-      "when": "2026-12-17T02:09:37.000Z"
+      "when": "2026-12-17T03:40:41.000Z"
     },
     {
       "title": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
@@ -107,42 +143,6 @@
       "url": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "when": "2026-12-17T01:15:00.000Z"
-    },
-    {
-      "title": "Inside India newsletter: Trump wants a Boeing boom in India. Its airlines may not be ready",
-      "url": "https://www.cnbc.com/2026/12/17/trump-boeing-airbus-india-aviation-.html",
-      "source": "CNBC",
-      "when": "2026-12-17T01:14:18.000Z"
-    },
-    {
-      "title": "Senate passes bill banning Chinese automakers in U.S. through at least 2042",
-      "url": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
-      "source": "CNBC",
-      "when": "2026-12-17T00:52:38.000Z"
-    },
-    {
-      "title": "Europe's major central banks poised to follow the Fed with year-end rate hikes",
-      "url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
-      "source": "CNBC",
-      "when": "2026-12-17T00:01:01.000Z"
-    },
-    {
-      "title": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
-      "url": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html",
-      "source": "CNBC",
-      "when": "2026-12-16T23:48:39.000Z"
-    },
-    {
-      "title": "'We were basically flying blind' — Schwab customers bristle as popular Thinkorswim desktop platform hit with outage",
-      "url": "https://www.marketwatch.com/story/we-were-basically-flying-blind-schwab-customers-bristle-as-popular-thinkorswim-desktop-platform-hit-with-outage-ee7b726a?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "when": "2026-12-16T23:27:00.000Z"
-    },
-    {
-      "title": "Gov. Abbott looks to cement his legacy with TSMC's $22 billion Texas buildout plan",
-      "url": "https://www.cnbc.com/2026/12/16/abbott-cements-legacy-with-tsmcs-22-billion-texas-expansion-plan.html",
-      "source": "CNBC",
-      "when": "2026-12-16T23:18:14.000Z"
     }
   ],
   "errors": [
