@@ -1,148 +1,148 @@
 {
-  "fetched": "2026-12-18T11:01:10.820Z",
-  "fetchedLabel": "Dec 18, 6:01 AM ET",
+  "fetched": "2026-12-18T16:53:05.561Z",
+  "fetchedLabel": "Dec 18, 11:53 AM ET",
   "quotes": [
     {
       "name": "S&P 500",
-      "value": "7,196.60",
-      "chg": "+150.03",
-      "pct": "+2.13%",
+      "value": "7,311.27",
+      "chg": "+245.10",
+      "pct": "+3.47%",
       "dir": "up"
     },
     {
       "name": "Nasdaq",
-      "value": "24,420.18",
-      "chg": "+1085.84",
-      "pct": "+4.65%",
+      "value": "24,797.15",
+      "chg": "+1209.19",
+      "pct": "+5.13%",
       "dir": "up"
     },
     {
       "name": "Dow 30",
-      "value": "48,973.79",
-      "chg": "-174.80",
-      "pct": "-0.36%",
-      "dir": "down"
+      "value": "49,844.88",
+      "chg": "+851.00",
+      "pct": "+1.74%",
+      "dir": "up"
     },
     {
       "name": "Russell 2000",
-      "value": "2,667.86",
-      "chg": "+14.83",
-      "pct": "+0.56%",
+      "value": "2,695.72",
+      "chg": "+49.56",
+      "pct": "+1.87%",
       "dir": "up"
     },
     {
       "name": "10Y Treasury",
-      "value": "4.97%",
-      "chg": "+0.09",
-      "pct": "+1.80%",
+      "value": "4.98%",
+      "chg": "+0.12",
+      "pct": "+2.47%",
       "dir": "up"
     },
     {
       "name": "Crude (WTI)",
-      "value": "$80.13",
-      "chg": "+2.61",
-      "pct": "+3.37%",
+      "value": "$80.88",
+      "chg": "+3.36",
+      "pct": "+4.33%",
       "dir": "up"
     },
     {
       "name": "Gold",
-      "value": "$3,666.40",
-      "chg": "-23.20",
-      "pct": "-0.63%",
+      "value": "$3,663.90",
+      "chg": "-25.70",
+      "pct": "-0.70%",
       "dir": "down"
     },
     {
       "name": "VIX",
-      "value": "20.81",
-      "chg": "-3.80",
-      "pct": "-15.44%",
+      "value": "18.01",
+      "chg": "-6.60",
+      "pct": "-26.82%",
       "dir": "down"
     }
   ],
   "headlines": [
     {
-      "title": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
-      "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
-      "source": "CNBC",
-      "when": "2026-12-18T10:57:12.000Z"
-    },
-    {
-      "title": "Elizabeth Holmes asks to be freed from prison in new challenge to Theranos conviction",
-      "url": "https://www.cnbc.com/2026/12/18/elizabeth-holmes-theranos-fraud-conviction.html",
-      "source": "CNBC",
-      "when": "2026-12-18T10:34:01.000Z"
-    },
-    {
-      "title": "The 'leading indicator of leading indicators' is flashing warning signs for profit growth next year",
-      "url": "https://www.marketwatch.com/story/the-leading-indicator-of-leading-indicators-is-flashing-warning-signs-for-profit-growth-next-year-41e945a5?mod=mw_rss_topstories",
+      "title": "This app gives strangers a veto over your impulse buys. More than 1 million users have signed up.",
+      "url": "https://www.marketwatch.com/story/this-app-gives-strangers-a-veto-over-your-impulse-buys-more-than-1-million-users-have-signed-up-ae254ebe?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "when": "2026-12-18T10:16:00.000Z"
+      "when": "2026-12-18T16:38:00.000Z"
     },
     {
-      "title": "Nike tests Wall Street's patience with a turnaround that's taking years to manifest",
-      "url": "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories",
+      "title": "Google launches Gemini Helium AI model that can cut coding costs",
+      "url": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
+      "source": "CNBC",
+      "when": "2026-12-18T16:35:38.000Z"
+    },
+    {
+      "title": "My late mother promised me her $20,000 jewelry collection 10 years ago. Now my sister wants proof it's mine.",
+      "url": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "when": "2026-12-18T10:14:00.000Z"
+      "when": "2026-12-18T16:03:00.000Z"
     },
     {
-      "title": "Why Micron's stock is dropping after earnings — and weighing down the broader AI trade",
+      "title": "Darden Restaurants stock rises on Uber Eats partnership, Olive Garden rebound",
+      "url": "https://www.cnbc.com/2026/12/18/darden-restaurants-dri-q2-2027-earnings.html",
+      "source": "CNBC",
+      "when": "2026-12-18T15:57:44.000Z"
+    },
+    {
+      "title": "Family offices butt heads as they try to boost headcount",
+      "url": "https://www.cnbc.com/2026/12/18/family-offices-to-boost-salaries-and-hiring-in-2027-amid-talent-war.html",
+      "source": "CNBC",
+      "when": "2026-12-18T15:54:28.000Z"
+    },
+    {
+      "title": "Why Micron's stock is sliding after earnings — and weighing down the broader AI trade",
       "url": "https://www.marketwatch.com/story/why-microns-stock-is-dropping-after-earnings-and-weighing-down-the-broader-ai-trade-02995046?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "when": "2026-12-18T09:07:00.000Z"
+      "when": "2026-12-18T15:51:00.000Z"
     },
     {
-      "title": "CD sales are surging — here's why Gen Z are driving a physical music revival",
-      "url": "https://www.cnbc.com/2026/12/18/cd-sales-us-physical-music-revival.html",
+      "title": "Inside the intensive training NFL players endure — for second careers in broadcasting",
+      "url": "https://www.cnbc.com/2026/12/18/inside-the-training-nfl-players-endure-for-careers-in-broadcasting.html",
       "source": "CNBC",
-      "when": "2026-12-18T07:24:26.000Z"
+      "when": "2026-12-18T15:41:19.000Z"
     },
     {
-      "title": "Why South Korea's central bank is staring at a potential strike for the first time in 76 years",
-      "url": "https://www.cnbc.com/2026/12/18/bok-south-korea-central-bank-strike.html",
+      "title": "Airlines bet on the rich like never before to fuel profits for years to come",
+      "url": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html",
       "source": "CNBC",
-      "when": "2026-12-18T06:19:28.000Z"
+      "when": "2026-12-18T15:21:21.000Z"
     },
     {
-      "title": "How managers can coach their teams as AI changes the job",
-      "url": "https://www.cnbc.com/2026/12/18/manager-coaching-teams-ai-adoption.html",
-      "source": "CNBC",
-      "when": "2026-12-18T05:01:01.000Z"
+      "title": "'I'm so stressed': My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who's right?",
+      "url": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "when": "2026-12-18T15:18:00.000Z"
     },
     {
-      "title": "Schwab begins restoring Thinkorswim access after two-day outage, but cause remains unclear",
-      "url": "https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html",
-      "source": "CNBC",
-      "when": "2026-12-18T05:00:52.000Z"
+      "title": "Gen Z and millennials are saving in their 401(k)s earlier than any generation before them. So why are they raiding them?",
+      "url": "https://www.marketwatch.com/story/gen-z-and-millennials-are-saving-in-their-401-k-s-earlier-than-any-generation-before-them-so-why-are-they-raiding-them-ab4a207e?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "when": "2026-12-18T15:17:00.000Z"
     },
     {
-      "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
-      "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+      "title": "An eerie similarity to 1929 emerges as markets head toward record-breaking options expiry",
+      "url": "https://www.cnbc.com/2026/12/18/an-eerie-similarity-to-1929-emerges-as-markets-head-toward-record-breaking-options-expiry.html",
       "source": "CNBC",
-      "when": "2026-12-18T03:58:03.000Z"
+      "when": "2026-12-18T15:15:23.000Z"
+    },
+    {
+      "title": "Congress passes bill to fix retirement rules, enhance taxpayer protections. Here's what to know",
+      "url": "https://www.cnbc.com/2026/12/17/secure-2-0-retirement-irs-taxpayer-service-bill.html",
+      "source": "CNBC",
+      "when": "2026-12-18T15:08:54.000Z"
+    },
+    {
+      "title": "The Fed is rethinking how it signals interest rates. What could replace the 'dot plot'?",
+      "url": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
+      "source": "CNBC",
+      "when": "2026-12-18T15:02:49.000Z"
     },
     {
       "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
       "url": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "when": "2026-12-18T01:45:00.000Z"
-    },
-    {
-      "title": "Micron's days of blowout earnings forecasts may be in the past, and its stock is feeling the pressure",
-      "url": "https://www.marketwatch.com/story/microns-days-of-blowout-earnings-forecasts-may-be-in-the-past-and-its-stock-is-feeling-the-pressure-b0bd523f?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "when": "2026-12-18T01:07:00.000Z"
-    },
-    {
-      "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
-      "url": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "when": "2026-12-18T00:00:00.000Z"
-    },
-    {
-      "title": "Elon Musk, SpaceXSI sued over Maryland man's gambling addiction, suicide",
-      "url": "https://www.cnbc.com/2026/12/17/musk-spacexsi-gambling-suicide-lawsuit.html",
-      "source": "CNBC",
-      "when": "2026-12-17T23:33:36.000Z"
+      "when": "2026-12-18T15:00:00.000Z"
     }
   ],
   "errors": [
