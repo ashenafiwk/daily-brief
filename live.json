@@ -1,6 +1,6 @@
 {
-  "fetched": "2026-12-18T04:43:45.002Z",
-  "fetchedLabel": "Dec 17, 11:43 PM ET",
+  "fetched": "2026-12-18T11:01:10.820Z",
+  "fetchedLabel": "Dec 18, 6:01 AM ET",
   "quotes": [
     {
       "name": "S&P 500",
@@ -39,44 +39,86 @@
     },
     {
       "name": "Crude (WTI)",
-      "value": "$80.57",
-      "chg": "+3.05",
-      "pct": "+3.93%",
+      "value": "$80.13",
+      "chg": "+2.61",
+      "pct": "+3.37%",
       "dir": "up"
     },
     {
       "name": "Gold",
-      "value": "$3,690.00",
-      "chg": "+0.40",
-      "pct": "+0.01%",
-      "dir": "up"
+      "value": "$3,666.40",
+      "chg": "-23.20",
+      "pct": "-0.63%",
+      "dir": "down"
     },
     {
       "name": "VIX",
-      "value": "20.38",
-      "chg": "-2.87",
-      "pct": "-12.34%",
+      "value": "20.81",
+      "chg": "-3.80",
+      "pct": "-15.44%",
       "dir": "down"
     }
   ],
   "headlines": [
     {
-      "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
-      "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+      "title": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
+      "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
       "source": "CNBC",
-      "when": "2026-12-18T03:58:03.000Z"
+      "when": "2026-12-18T10:57:12.000Z"
+    },
+    {
+      "title": "Elizabeth Holmes asks to be freed from prison in new challenge to Theranos conviction",
+      "url": "https://www.cnbc.com/2026/12/18/elizabeth-holmes-theranos-fraud-conviction.html",
+      "source": "CNBC",
+      "when": "2026-12-18T10:34:01.000Z"
+    },
+    {
+      "title": "The 'leading indicator of leading indicators' is flashing warning signs for profit growth next year",
+      "url": "https://www.marketwatch.com/story/the-leading-indicator-of-leading-indicators-is-flashing-warning-signs-for-profit-growth-next-year-41e945a5?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "when": "2026-12-18T10:16:00.000Z"
     },
     {
       "title": "Nike tests Wall Street's patience with a turnaround that's taking years to manifest",
       "url": "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "when": "2026-12-18T02:46:00.000Z"
+      "when": "2026-12-18T10:14:00.000Z"
     },
     {
-      "title": "Micron's beat-and-raise wasn't enough. What's hitting the stock and how we feel about it",
-      "url": "https://www.cnbc.com/investingclub/2026/12/17/micron-earnings-q1-2027-stock-reaction.html",
+      "title": "Why Micron's stock is dropping after earnings — and weighing down the broader AI trade",
+      "url": "https://www.marketwatch.com/story/why-microns-stock-is-dropping-after-earnings-and-weighing-down-the-broader-ai-trade-02995046?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "when": "2026-12-18T09:07:00.000Z"
+    },
+    {
+      "title": "CD sales are surging — here's why Gen Z are driving a physical music revival",
+      "url": "https://www.cnbc.com/2026/12/18/cd-sales-us-physical-music-revival.html",
       "source": "CNBC",
-      "when": "2026-12-18T01:48:52.000Z"
+      "when": "2026-12-18T07:24:26.000Z"
+    },
+    {
+      "title": "Why South Korea's central bank is staring at a potential strike for the first time in 76 years",
+      "url": "https://www.cnbc.com/2026/12/18/bok-south-korea-central-bank-strike.html",
+      "source": "CNBC",
+      "when": "2026-12-18T06:19:28.000Z"
+    },
+    {
+      "title": "How managers can coach their teams as AI changes the job",
+      "url": "https://www.cnbc.com/2026/12/18/manager-coaching-teams-ai-adoption.html",
+      "source": "CNBC",
+      "when": "2026-12-18T05:01:01.000Z"
+    },
+    {
+      "title": "Schwab begins restoring Thinkorswim access after two-day outage, but cause remains unclear",
+      "url": "https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html",
+      "source": "CNBC",
+      "when": "2026-12-18T05:00:52.000Z"
+    },
+    {
+      "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
+      "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+      "source": "CNBC",
+      "when": "2026-12-18T03:58:03.000Z"
     },
     {
       "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
@@ -101,48 +143,6 @@
       "url": "https://www.cnbc.com/2026/12/17/musk-spacexsi-gambling-suicide-lawsuit.html",
       "source": "CNBC",
       "when": "2026-12-17T23:33:36.000Z"
-    },
-    {
-      "title": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
-      "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
-      "source": "CNBC",
-      "when": "2026-12-17T23:21:06.000Z"
-    },
-    {
-      "title": "'My wife thinks I'd be foolish to give him money': My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
-      "url": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "when": "2026-12-17T23:18:00.000Z"
-    },
-    {
-      "title": "Jim Cramer says Wall Street's worst fears didn't materialize — and stocks soared",
-      "url": "https://www.cnbc.com/2026/12/17/cramer-wall-streets-worst-fears-didnt-appear-and-stocks-soared.html",
-      "source": "CNBC",
-      "when": "2026-12-17T23:15:50.000Z"
-    },
-    {
-      "title": "FDA approves Novo's next-generation obesity injection, Glemway",
-      "url": "https://www.cnbc.com/2026/12/17/fda-approves-novos-next-generation-obesity-injection-glemway.html",
-      "source": "CNBC",
-      "when": "2026-12-17T23:15:12.000Z"
-    },
-    {
-      "title": "Chip stocks just entered a new bull market. Here's what history says could happen next.",
-      "url": "https://www.marketwatch.com/story/chip-stocks-just-entered-a-new-bull-market-heres-what-history-says-could-happen-next-b4544248?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "when": "2026-12-17T23:11:00.000Z"
-    },
-    {
-      "title": "Move over, Wegovy. Americans will have a new weight-loss shot to choose from.",
-      "url": "https://www.marketwatch.com/story/move-over-wegovy-americans-will-have-a-new-weight-loss-shot-to-choose-from-c2146931?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "when": "2026-12-17T23:07:00.000Z"
-    },
-    {
-      "title": "FIFA confirms 2030 and 2034 men's World Cups will air on Netflix in the U.S.",
-      "url": "https://www.cnbc.com/2026/12/17/fifa-announces-2030-2034-mens-world-cups-will-air-on-netflix-in-us.html",
-      "source": "CNBC",
-      "when": "2026-12-17T22:55:07.000Z"
     }
   ],
   "errors": [
