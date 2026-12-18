@@ -1,33 +1,33 @@
 {
-  "fetched": "2026-12-18T16:53:05.561Z",
-  "fetchedLabel": "Dec 18, 11:53 AM ET",
+  "fetched": "2026-12-18T20:59:35.750Z",
+  "fetchedLabel": "Dec 18, 3:59 PM ET",
   "quotes": [
     {
       "name": "S&P 500",
-      "value": "7,311.27",
-      "chg": "+245.10",
-      "pct": "+3.47%",
+      "value": "7,304.63",
+      "chg": "+238.46",
+      "pct": "+3.37%",
       "dir": "up"
     },
     {
       "name": "Nasdaq",
-      "value": "24,797.15",
-      "chg": "+1209.19",
-      "pct": "+5.13%",
+      "value": "24,891.20",
+      "chg": "+1303.24",
+      "pct": "+5.53%",
       "dir": "up"
     },
     {
       "name": "Dow 30",
-      "value": "49,844.88",
-      "chg": "+851.00",
-      "pct": "+1.74%",
+      "value": "49,605.38",
+      "chg": "+611.50",
+      "pct": "+1.25%",
       "dir": "up"
     },
     {
       "name": "Russell 2000",
-      "value": "2,695.72",
-      "chg": "+49.56",
-      "pct": "+1.87%",
+      "value": "2,691.23",
+      "chg": "+45.07",
+      "pct": "+1.70%",
       "dir": "up"
     },
     {
@@ -39,110 +39,110 @@
     },
     {
       "name": "Crude (WTI)",
-      "value": "$80.88",
-      "chg": "+3.36",
-      "pct": "+4.33%",
+      "value": "$80.97",
+      "chg": "+3.45",
+      "pct": "+4.45%",
       "dir": "up"
     },
     {
       "name": "Gold",
-      "value": "$3,663.90",
-      "chg": "-25.70",
-      "pct": "-0.70%",
+      "value": "$3,669.60",
+      "chg": "-20.00",
+      "pct": "-0.54%",
       "dir": "down"
     },
     {
       "name": "VIX",
-      "value": "18.01",
-      "chg": "-6.60",
-      "pct": "-26.82%",
+      "value": "17.53",
+      "chg": "-7.08",
+      "pct": "-28.77%",
       "dir": "down"
     }
   ],
   "headlines": [
     {
-      "title": "This app gives strangers a veto over your impulse buys. More than 1 million users have signed up.",
-      "url": "https://www.marketwatch.com/story/this-app-gives-strangers-a-veto-over-your-impulse-buys-more-than-1-million-users-have-signed-up-ae254ebe?mod=mw_rss_topstories",
+      "title": "Perella Weinberg's stock plunge exposes Wall Street's increasing run-on-the-rainmaker risk",
+      "url": "https://www.marketwatch.com/story/perella-weinbergs-stock-plunge-exposes-wall-streets-increasing-run-on-the-rainmaker-risk-60603b74?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "when": "2026-12-18T16:38:00.000Z"
+      "when": "2026-12-18T20:47:00.000Z"
+    },
+    {
+      "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
+      "url": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
+      "source": "CNBC",
+      "when": "2026-12-18T20:27:28.000Z"
+    },
+    {
+      "title": "Oil gains more than 5% this week as Iranian tanker attacks spread beyond Strait of Hormuz",
+      "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
+      "source": "CNBC",
+      "when": "2026-12-18T20:06:55.000Z"
+    },
+    {
+      "title": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
+      "url": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html",
+      "source": "CNBC",
+      "when": "2026-12-18T19:58:58.000Z"
+    },
+    {
+      "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+      "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
+      "source": "CNBC",
+      "when": "2026-12-18T19:54:20.000Z"
+    },
+    {
+      "title": "Another hot IPO is fast-tracked into the Nasdaq 100 — plus, Micron moves up the AI food chain",
+      "url": "https://www.cnbc.com/investingclub/2026/12/18/another-hot-ipo-fast-tracked-into-the-ndx-micron-moves-up-ai-food-chain.html",
+      "source": "CNBC",
+      "when": "2026-12-18T19:31:31.000Z"
+    },
+    {
+      "title": "Amazon signs deal with rival Zipline to boost drone deliveries",
+      "url": "https://www.cnbc.com/2026/12/18/amazon-signs-deal-with-rival-zipline-to-boost-drone-deliveries.html",
+      "source": "CNBC",
+      "when": "2026-12-18T19:25:48.000Z"
     },
     {
       "title": "Google launches Gemini Helium AI model that can cut coding costs",
       "url": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
       "source": "CNBC",
-      "when": "2026-12-18T16:35:38.000Z"
+      "when": "2026-12-18T19:20:57.000Z"
     },
     {
-      "title": "My late mother promised me her $20,000 jewelry collection 10 years ago. Now my sister wants proof it's mine.",
-      "url": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
+      "title": "Lawsuit seeks to undo Trump name change of Lake Ontario to 'Lake America'",
+      "url": "https://www.cnbc.com/2026/12/18/trump-lawsuit-lake-ontario-america-canada.html",
+      "source": "CNBC",
+      "when": "2026-12-18T19:01:45.000Z"
+    },
+    {
+      "title": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
+      "url": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html",
+      "source": "CNBC",
+      "when": "2026-12-18T18:38:32.000Z"
+    },
+    {
+      "title": "Warren Buffett's will is full of information — but is it too much information?",
+      "url": "https://www.marketwatch.com/story/warren-buffetts-will-radical-transparency-or-tmi-453164b0?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "when": "2026-12-18T16:03:00.000Z"
+      "when": "2026-12-18T18:37:00.000Z"
     },
     {
-      "title": "Darden Restaurants stock rises on Uber Eats partnership, Olive Garden rebound",
-      "url": "https://www.cnbc.com/2026/12/18/darden-restaurants-dri-q2-2027-earnings.html",
-      "source": "CNBC",
-      "when": "2026-12-18T15:57:44.000Z"
-    },
-    {
-      "title": "Family offices butt heads as they try to boost headcount",
-      "url": "https://www.cnbc.com/2026/12/18/family-offices-to-boost-salaries-and-hiring-in-2027-amid-talent-war.html",
-      "source": "CNBC",
-      "when": "2026-12-18T15:54:28.000Z"
-    },
-    {
-      "title": "Why Micron's stock is sliding after earnings — and weighing down the broader AI trade",
-      "url": "https://www.marketwatch.com/story/why-microns-stock-is-dropping-after-earnings-and-weighing-down-the-broader-ai-trade-02995046?mod=mw_rss_topstories",
+      "title": "This app gives strangers a veto over your impulse buys. More than 1 million users have signed up.",
+      "url": "https://www.marketwatch.com/story/this-app-gives-strangers-a-veto-over-your-impulse-buys-more-than-1-million-users-have-signed-up-ae254ebe?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "when": "2026-12-18T15:51:00.000Z"
+      "when": "2026-12-18T18:25:00.000Z"
     },
     {
-      "title": "Inside the intensive training NFL players endure — for second careers in broadcasting",
-      "url": "https://www.cnbc.com/2026/12/18/inside-the-training-nfl-players-endure-for-careers-in-broadcasting.html",
+      "title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron's $100 billion AI chip bet",
+      "url": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html",
       "source": "CNBC",
-      "when": "2026-12-18T15:41:19.000Z"
+      "when": "2026-12-18T18:25:00.000Z"
     },
     {
-      "title": "Airlines bet on the rich like never before to fuel profits for years to come",
-      "url": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html",
-      "source": "CNBC",
-      "when": "2026-12-18T15:21:21.000Z"
-    },
-    {
-      "title": "'I'm so stressed': My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who's right?",
-      "url": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
+      "title": "My best friend paused paying off her $61,000 in student loans for years. Here's what experts say she should do.",
+      "url": "https://www.marketwatch.com/story/my-best-friend-paused-paying-off-her-61-000-in-student-loans-for-years-heres-what-experts-say-she-should-do-86bbb067?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "when": "2026-12-18T15:18:00.000Z"
-    },
-    {
-      "title": "Gen Z and millennials are saving in their 401(k)s earlier than any generation before them. So why are they raiding them?",
-      "url": "https://www.marketwatch.com/story/gen-z-and-millennials-are-saving-in-their-401-k-s-earlier-than-any-generation-before-them-so-why-are-they-raiding-them-ab4a207e?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "when": "2026-12-18T15:17:00.000Z"
-    },
-    {
-      "title": "An eerie similarity to 1929 emerges as markets head toward record-breaking options expiry",
-      "url": "https://www.cnbc.com/2026/12/18/an-eerie-similarity-to-1929-emerges-as-markets-head-toward-record-breaking-options-expiry.html",
-      "source": "CNBC",
-      "when": "2026-12-18T15:15:23.000Z"
-    },
-    {
-      "title": "Congress passes bill to fix retirement rules, enhance taxpayer protections. Here's what to know",
-      "url": "https://www.cnbc.com/2026/12/17/secure-2-0-retirement-irs-taxpayer-service-bill.html",
-      "source": "CNBC",
-      "when": "2026-12-18T15:08:54.000Z"
-    },
-    {
-      "title": "The Fed is rethinking how it signals interest rates. What could replace the 'dot plot'?",
-      "url": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
-      "source": "CNBC",
-      "when": "2026-12-18T15:02:49.000Z"
-    },
-    {
-      "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-      "url": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "when": "2026-12-18T15:00:00.000Z"
+      "when": "2026-12-18T18:24:00.000Z"
     }
   ],
   "errors": [
