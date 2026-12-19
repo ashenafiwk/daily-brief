@@ -1,6 +1,6 @@
 {
-  "fetched": "2026-12-19T16:47:14.532Z",
-  "fetchedLabel": "Dec 19, 11:47 AM ET",
+  "fetched": "2026-12-19T20:07:55.452Z",
+  "fetchedLabel": "Dec 19, 3:07 PM ET",
   "quotes": [
     {
       "name": "S&P 500",
@@ -61,6 +61,30 @@
   ],
   "headlines": [
     {
+      "title": "My late mother promised me her $20,000 jewelry collection 10 years ago. Now my sister wants proof it's mine.",
+      "url": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "when": "2026-12-19T20:00:00.000Z"
+    },
+    {
+      "title": "Why cybersecurity stocks are a 'contra-AI trade' built to win in almost any scenario, according to BofA",
+      "url": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "when": "2026-12-19T19:31:00.000Z"
+    },
+    {
+      "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+      "url": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "when": "2026-12-19T19:31:00.000Z"
+    },
+    {
+      "title": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
+      "url": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html",
+      "source": "CNBC",
+      "when": "2026-12-19T18:19:58.000Z"
+    },
+    {
       "title": "You're not a bad person if you feel weird about a friend's big work win, says expert—here's how to handle it",
       "url": "https://www.cnbc.com/make-it/2026/12/19/what-to-do-when-you-feel-weird-about-a-friends-big-work-win.html",
       "source": "CNBC",
@@ -119,30 +143,6 @@
       "url": "https://www.marketwatch.com/story/the-economy-is-beset-by-high-inflation-and-an-ai-backlash-will-the-new-year-be-better-43672276?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "when": "2026-12-19T14:00:00.000Z"
-    },
-    {
-      "title": "Why this bond-market indicator suggests the stock market's selloff has further to go",
-      "url": "https://www.marketwatch.com/story/why-this-bond-market-indicator-suggests-the-stock-markets-selloff-has-further-to-go-bf9eb022?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "when": "2026-12-19T13:31:00.000Z"
-    },
-    {
-      "title": "Wall Street's new 'chipdollar' theory — that AI is fueling the dollar — has one fatal flaw",
-      "url": "https://www.marketwatch.com/story/wall-streets-new-chipdollar-theory-that-ai-is-fueling-the-dollar-has-one-fatal-flaw-c0def744?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "when": "2026-12-19T13:20:00.000Z"
-    },
-    {
-      "title": "Gen Zers nearing 30 feel ready to grow up. Will the world let them?",
-      "url": "https://www.cnbc.com/make-it/2026/12/19/oldest-gen-zers-turning-30.html",
-      "source": "CNBC",
-      "when": "2026-12-19T13:10:02.000Z"
-    },
-    {
-      "title": "Democrats disagree on how urgently to pursue key issues like Medicare for All, CNBC survey finds",
-      "url": "https://www.cnbc.com/2026/12/19/democrats-medicare-for-all-priorities-cnbc-survey.html",
-      "source": "CNBC",
-      "when": "2026-12-19T13:00:01.000Z"
     }
   ],
   "errors": [
