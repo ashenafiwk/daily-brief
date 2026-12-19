@@ -1,6 +1,6 @@
 {
-  "fetched": "2026-12-19T00:20:28.281Z",
-  "fetchedLabel": "Dec 18, 7:20 PM ET",
+  "fetched": "2026-12-19T05:38:04.906Z",
+  "fetchedLabel": "Dec 19, 12:38 AM ET",
   "quotes": [
     {
       "name": "S&P 500",
@@ -39,27 +39,33 @@
     },
     {
       "name": "Crude (WTI)",
-      "value": "$81.05",
-      "chg": "+3.53",
-      "pct": "+4.55%",
+      "value": "$80.69",
+      "chg": "+3.17",
+      "pct": "+4.09%",
       "dir": "up"
     },
     {
       "name": "Gold",
-      "value": "$3,675.10",
-      "chg": "-14.50",
-      "pct": "-0.39%",
+      "value": "$3,677.90",
+      "chg": "-11.70",
+      "pct": "-0.32%",
       "dir": "down"
     },
     {
       "name": "VIX",
       "value": "17.39",
-      "chg": "-7.22",
-      "pct": "-29.34%",
+      "chg": "-5.86",
+      "pct": "-25.20%",
       "dir": "down"
     }
   ],
   "headlines": [
+    {
+      "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
+      "url": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
+      "source": "CNBC",
+      "when": "2026-12-19T04:28:46.000Z"
+    },
     {
       "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
       "url": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
@@ -71,12 +77,6 @@
       "url": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "when": "2026-12-18T23:45:00.000Z"
-    },
-    {
-      "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
-      "url": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
-      "source": "CNBC",
-      "when": "2026-12-18T23:35:23.000Z"
     },
     {
       "title": "'This keeps me awake at night': Could rogue AI agents empty my bank account and life savings?",
