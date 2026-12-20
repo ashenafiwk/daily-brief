@@ -1,6 +1,6 @@
 {
-  "fetched": "2026-12-20T02:13:06.849Z",
-  "fetchedLabel": "Dec 19, 9:13 PM ET",
+  "fetched": "2026-12-20T08:38:59.749Z",
+  "fetchedLabel": "Dec 20, 3:38 AM ET",
   "quotes": [
     {
       "name": "S&P 500",
@@ -40,15 +40,15 @@
     {
       "name": "Crude (WTI)",
       "value": "$80.69",
-      "chg": "+3.17",
-      "pct": "+4.09%",
+      "chg": "+4.61",
+      "pct": "+6.06%",
       "dir": "up"
     },
     {
       "name": "Gold",
       "value": "$3,677.90",
-      "chg": "-11.70",
-      "pct": "-0.32%",
+      "chg": "-60.20",
+      "pct": "-1.61%",
       "dir": "down"
     },
     {
