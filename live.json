@@ -1,6 +1,6 @@
 {
-  "fetched": "2026-12-21T02:29:36.022Z",
-  "fetchedLabel": "Dec 20, 9:29 PM ET",
+  "fetched": "2026-12-21T09:33:42.978Z",
+  "fetchedLabel": "Dec 21, 4:33 AM ET",
   "quotes": [
     {
       "name": "S&P 500",
@@ -39,38 +39,80 @@
     },
     {
       "name": "Crude (WTI)",
-      "value": "$81.43",
-      "chg": "+5.35",
-      "pct": "+7.03%",
+      "value": "$80.54",
+      "chg": "+2.20",
+      "pct": "+2.81%",
       "dir": "up"
     },
     {
       "name": "Gold",
-      "value": "$3,677.70",
-      "chg": "-60.40",
-      "pct": "-1.62%",
-      "dir": "down"
+      "value": "$3,660.20",
+      "chg": "+21.40",
+      "pct": "+0.59%",
+      "dir": "up"
     },
     {
       "name": "VIX",
-      "value": "17.39",
-      "chg": "-7.22",
-      "pct": "-29.34%",
+      "value": "17.73",
+      "chg": "-7.67",
+      "pct": "-30.20%",
       "dir": "down"
     }
   ],
   "headlines": [
     {
-      "title": "Nvidia customer Megaspeed could face further action in Singapore",
-      "url": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html",
+      "title": "Treasury yields hold steady as holiday-shortened week begins",
+      "url": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
       "source": "CNBC",
-      "when": "2026-12-21T02:02:34.000Z"
+      "when": "2026-12-21T08:41:15.000Z"
     },
     {
       "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
       "url": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
       "source": "CNBC",
-      "when": "2026-12-21T01:35:58.000Z"
+      "when": "2026-12-21T08:28:12.000Z"
+    },
+    {
+      "title": "OpenAI agents hold a virtual wedding and train a 'daughter' model — raising alarms about human control",
+      "url": "https://www.marketwatch.com/story/openai-agents-go-rogue-in-bizarre-incident-that-raises-the-question-what-if-ai-puts-its-goals-ahead-of-ours-e0546bdc?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "when": "2026-12-21T08:26:00.000Z"
+    },
+    {
+      "title": "War, upsets and upheaval: Defining geopolitical moments of 2026",
+      "url": "https://www.cnbc.com/2026/12/21/top-geopolitics-moments-2026.html",
+      "source": "CNBC",
+      "when": "2026-12-21T07:22:50.000Z"
+    },
+    {
+      "title": "Investors are betting on a bond bounce in 2027. Here's why",
+      "url": "https://www.cnbc.com/2026/12/21/2027-bond-market-outlook.html",
+      "source": "CNBC",
+      "when": "2026-12-21T06:00:01.000Z"
+    },
+    {
+      "title": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
+      "url": "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html",
+      "source": "CNBC",
+      "when": "2026-12-21T05:04:04.000Z"
+    },
+    {
+      "title": "'This keeps me awake at night': Could rogue AI agents empty my bank account and life savings?",
+      "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "when": "2026-12-21T04:30:00.000Z"
+    },
+    {
+      "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+      "url": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "when": "2026-12-21T04:15:00.000Z"
+    },
+    {
+      "title": "Nvidia customer Megaspeed could face further action in Singapore",
+      "url": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html",
+      "source": "CNBC",
+      "when": "2026-12-21T03:38:01.000Z"
     },
     {
       "title": "Ignore death crosses and other nonsense — signs of market resilience are everywhere",
@@ -85,6 +127,12 @@
       "when": "2026-12-20T22:39:30.000Z"
     },
     {
+      "title": "Annual defense bill fails for first time in over six decades",
+      "url": "https://www.cnbc.com/2026/12/20/ndaa-failure-defense-bill-senate-congress.html",
+      "source": "CNBC",
+      "when": "2026-12-20T20:07:09.000Z"
+    },
+    {
       "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
       "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
       "source": "CNBC",
@@ -95,54 +143,6 @@
       "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
       "source": "CNBC",
       "when": "2026-12-20T19:30:58.000Z"
-    },
-    {
-      "title": "3 big things we're watching in the holiday-shortened trading week ahead",
-      "url": "https://www.cnbc.com/investingclub/2026/12/20/3-big-things-were-watching-in-the-holiday-shortened-trading-week-ahead.html",
-      "source": "CNBC",
-      "when": "2026-12-20T18:18:35.000Z"
-    },
-    {
-      "title": "'Dunesday' shattered domestic box office records but didn't live up to analysts' lofty expectations",
-      "url": "https://www.cnbc.com/2026/12/20/dunesday-shatters-box-office-records-best-weekend-ever.html",
-      "source": "CNBC",
-      "when": "2026-12-20T18:18:29.000Z"
-    },
-    {
-      "title": "'This keeps me awake at night': Could rogue AI agents empty my bank account and life savings?",
-      "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "when": "2026-12-20T17:05:00.000Z"
-    },
-    {
-      "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-      "url": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "when": "2026-12-20T16:45:00.000Z"
-    },
-    {
-      "title": "I retired at 40 and felt like I lost my identity—the cure was returning to what I loved at 16",
-      "url": "https://www.cnbc.com/make-it/2026/12/20/early-retirement-40-rediscovering-teenage-passions.html",
-      "source": "CNBC",
-      "when": "2026-12-20T16:30:02.000Z"
-    },
-    {
-      "title": "How Micron morphed into one of America's biggest moneymakers — in three charts",
-      "url": "https://www.marketwatch.com/story/how-micron-morphed-into-one-of-americas-biggest-moneymakers-in-three-charts-6a10ffa7?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "when": "2026-12-20T15:01:00.000Z"
-    },
-    {
-      "title": "Can stocks pull off the sort of Christmas miracle we haven't seen in 18 years?",
-      "url": "https://www.marketwatch.com/story/can-stocks-pull-off-a-christmas-miracle-like-we-havent-seen-in-18-years-a3384e74?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "when": "2026-12-20T14:59:00.000Z"
-    },
-    {
-      "title": "Dec. 31 is the deadline to sign up for a bigger federal student loan autopay discount. Here's how to get it",
-      "url": "https://www.cnbc.com/2026/12/20/federal-student-loan-autopay-interest-rate-discount.html",
-      "source": "CNBC",
-      "when": "2026-12-20T14:30:01.000Z"
     }
   ],
   "errors": [
