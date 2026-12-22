@@ -1,40 +1,40 @@
 {
-  "fetched": "2026-12-22T16:33:26.371Z",
-  "fetchedLabel": "Dec 22, 11:33 AM ET",
+  "fetched": "2026-12-22T21:50:25.064Z",
+  "fetchedLabel": "Dec 22, 4:50 PM ET",
   "quotes": [
     {
       "name": "S&P 500",
-      "value": "7,293.62",
-      "chg": "+400.16",
-      "pct": "+5.80%",
+      "value": "7,318.07",
+      "chg": "+424.61",
+      "pct": "+6.16%",
       "dir": "up"
     },
     {
       "name": "Nasdaq",
-      "value": "24,633.34",
-      "chg": "+1526.91",
-      "pct": "+6.61%",
+      "value": "24,745.98",
+      "chg": "+1639.55",
+      "pct": "+7.10%",
       "dir": "up"
     },
     {
       "name": "Dow 30",
-      "value": "49,676.65",
-      "chg": "+1963.14",
-      "pct": "+4.11%",
+      "value": "49,781.23",
+      "chg": "+2067.72",
+      "pct": "+4.33%",
       "dir": "up"
     },
     {
       "name": "Russell 2000",
-      "value": "2,678.14",
-      "chg": "+92.59",
-      "pct": "+3.58%",
+      "value": "2,676.87",
+      "chg": "+91.32",
+      "pct": "+3.53%",
       "dir": "up"
     },
     {
       "name": "10Y Treasury",
-      "value": "5.02%",
+      "value": "5.01%",
       "chg": "+0.12",
-      "pct": "+2.47%",
+      "pct": "+2.37%",
       "dir": "up"
     },
     {
@@ -46,103 +46,103 @@
     },
     {
       "name": "Gold",
-      "value": "$3,610.30",
-      "chg": "-124.30",
-      "pct": "-3.33%",
+      "value": "$3,613.20",
+      "chg": "-121.40",
+      "pct": "-3.25%",
       "dir": "down"
     },
     {
       "name": "VIX",
-      "value": "17.71",
-      "chg": "-6.06",
-      "pct": "-25.49%",
+      "value": "17.35",
+      "chg": "-6.42",
+      "pct": "-27.01%",
       "dir": "down"
     }
   ],
   "headlines": [
     {
-      "title": "SAP looks to catch up in AI with Pigment deal. Source puts price at $3 billion",
-      "url": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html",
-      "source": "CNBC",
-      "when": "2026-12-22T16:32:32.000Z"
-    },
-    {
-      "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
-      "url": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
-      "source": "CNBC",
-      "when": "2026-12-22T16:30:11.000Z"
-    },
-    {
-      "title": "Jim Cramer says these 5 stocks are buys as China chip curbs rattle the market",
-      "url": "https://www.cnbc.com/investingclub/2026/12/22/jim-cramer-says-these-5-stocks-are-buys-as-china-chip-curbs-rattle-the-market.html",
-      "source": "CNBC",
-      "when": "2026-12-22T16:25:16.000Z"
-    },
-    {
-      "title": "What happens if Jensen Huang gets 'hit by a bus'? Nvidia now has a partial answer on succession.",
-      "url": "https://www.marketwatch.com/story/what-happens-if-jensen-huang-gets-hit-by-a-bus-nvidia-now-has-a-partial-answer-on-succession-0938d70b?mod=mw_rss_topstories",
+      "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+      "url": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "when": "2026-12-22T16:25:00.000Z"
-    },
-    {
-      "title": "Senate Democrat calls Hegseth to testify before Congress on Iran war",
-      "url": "https://www.cnbc.com/2026/12/22/senate-democrat-hegseth-testify-iran-war.html",
-      "source": "CNBC",
-      "when": "2026-12-22T16:23:03.000Z"
-    },
-    {
-      "title": "Trump touts SpaceX stock gift. How Trump Accounts compare with 529s and custodial accounts",
-      "url": "https://www.cnbc.com/2026/12/22/trump-accounts-529-plans-custodial-accounts-year-end-gifts.html",
-      "source": "CNBC",
-      "when": "2026-12-22T16:11:38.000Z"
-    },
-    {
-      "title": "I'm 32 and want to invest in prediction markets. Is this a bad way to diversify my portfolio?",
-      "url": "https://www.marketwatch.com/story/im-32-and-want-to-invest-in-prediction-markets-is-this-a-bad-way-to-diversify-my-portfolio-a2a20088?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "when": "2026-12-22T16:11:00.000Z"
-    },
-    {
-      "title": "Home buyers may be stuck with 7% mortgage rates next year. Blame the AI borrowing spree.",
-      "url": "https://www.marketwatch.com/story/home-buyers-may-be-stuck-with-7-mortgage-rates-next-year-blame-the-ai-borrowing-spree-affb14c2?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "when": "2026-12-22T16:10:00.000Z"
-    },
-    {
-      "title": "Chip stocks fall after House passes bill tightening AI export controls",
-      "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
-      "source": "CNBC",
-      "when": "2026-12-22T15:58:51.000Z"
-    },
-    {
-      "title": "Comcast co-CEO Brian Roberts to sell Versant stake to investor Len Blavatnik",
-      "url": "https://www.cnbc.com/2026/12/22/comcast-brian-roberts-versant-stake-len-blavatnik.html",
-      "source": "CNBC",
-      "when": "2026-12-22T15:46:19.000Z"
-    },
-    {
-      "title": "'She has no plans for marriage': My daughter, 39, earns $115,000, lives rent-free — but only has $30,000 for retirement. What s...",
-      "url": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "when": "2026-12-22T15:31:00.000Z"
-    },
-    {
-      "title": "Ready to retire? Answer these 5 questions to make sure your life after work is a happy one.",
-      "url": "https://www.marketwatch.com/story/ready-to-retire-answer-these-5-questions-to-make-sure-your-life-after-work-is-a-happy-one-ad372f87?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "when": "2026-12-22T15:29:00.000Z"
-    },
-    {
-      "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
-      "url": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "when": "2026-12-22T15:15:00.000Z"
+      "when": "2026-12-22T21:45:00.000Z"
     },
     {
       "title": "Is it fair to ask a family member for a loan right before Christmas?",
       "url": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "when": "2026-12-22T15:00:00.000Z"
+      "when": "2026-12-22T21:30:00.000Z"
+    },
+    {
+      "title": "Israel's Eisenkot lands in Florida for first meeting with Trump",
+      "url": "https://www.cnbc.com/2026/12/22/israel-eisenkot-trump.html",
+      "source": "CNBC",
+      "when": "2026-12-22T21:22:48.000Z"
+    },
+    {
+      "title": "SpaceX recovers Starship's booster and spacecraft for the first time in test flight",
+      "url": "https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html",
+      "source": "CNBC",
+      "when": "2026-12-22T21:20:44.000Z"
+    },
+    {
+      "title": "Comcast co-CEO Brian Roberts to sell Versant stake to investor Len Blavatnik",
+      "url": "https://www.cnbc.com/2026/12/22/comcast-brian-roberts-versant-stake-len-blavatnik.html",
+      "source": "CNBC",
+      "when": "2026-12-22T21:19:22.000Z"
+    },
+    {
+      "title": "What happens if Jensen Huang gets 'hit by a bus'? Nvidia now has a partial answer on succession.",
+      "url": "https://www.marketwatch.com/story/what-happens-if-jensen-huang-gets-hit-by-a-bus-nvidia-now-has-a-partial-answer-on-succession-0938d70b?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "when": "2026-12-22T21:18:00.000Z"
+    },
+    {
+      "title": "Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight",
+      "url": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
+      "source": "CNBC",
+      "when": "2026-12-22T21:06:10.000Z"
+    },
+    {
+      "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
+      "url": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
+      "source": "CNBC",
+      "when": "2026-12-22T21:02:42.000Z"
+    },
+    {
+      "title": "'This keeps me awake at night': Could rogue AI agents empty my bank account and life savings?",
+      "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "when": "2026-12-22T21:00:00.000Z"
+    },
+    {
+      "title": "My friend of 35 years is obsessed with other people's mortgages and homes. Should I end the friendship?",
+      "url": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "when": "2026-12-22T21:00:00.000Z"
+    },
+    {
+      "title": "SpaceX achieves its 'holy grail' — and Wall Street should pay attention",
+      "url": "https://www.marketwatch.com/story/spacex-achieves-its-holy-grail-and-wall-street-should-pay-attention-cdfa384f?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "when": "2026-12-22T21:00:00.000Z"
+    },
+    {
+      "title": "This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in",
+      "url": "https://www.cnbc.com/2026/12/22/nvidia-inverse-etf-performance-and-risks.html",
+      "source": "CNBC",
+      "when": "2026-12-22T20:56:26.000Z"
+    },
+    {
+      "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
+      "url": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "when": "2026-12-22T20:45:00.000Z"
+    },
+    {
+      "title": "Moderna is leading the S&P 500 this year. Here's what next for its personalized cancer vaccine.",
+      "url": "https://www.marketwatch.com/story/moderna-is-this-years-top-stock-heres-what-next-for-its-personalized-cancer-vaccine-08fabd3c?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "when": "2026-12-22T20:19:00.000Z"
     }
   ],
   "errors": [
