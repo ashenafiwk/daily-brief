@@ -1,6 +1,6 @@
 {
-  "fetched": "2026-12-22T02:00:04.919Z",
-  "fetchedLabel": "Dec 21, 9:00 PM ET",
+  "fetched": "2026-12-22T08:44:36.546Z",
+  "fetchedLabel": "Dec 22, 3:44 AM ET",
   "quotes": [
     {
       "name": "S&P 500",
@@ -39,44 +39,86 @@
     },
     {
       "name": "Crude (WTI)",
-      "value": "$81.30",
-      "chg": "+2.96",
-      "pct": "+3.78%",
+      "value": "$82.49",
+      "chg": "+0.98",
+      "pct": "+1.20%",
       "dir": "up"
     },
     {
       "name": "Gold",
-      "value": "$3,630.80",
-      "chg": "-8.00",
-      "pct": "-0.22%",
+      "value": "$3,611.70",
+      "chg": "-122.90",
+      "pct": "-3.29%",
       "dir": "down"
     },
     {
       "name": "VIX",
-      "value": "17.00",
-      "chg": "-8.40",
-      "pct": "-33.07%",
+      "value": "17.57",
+      "chg": "-6.20",
+      "pct": "-26.08%",
       "dir": "down"
     }
   ],
   "headlines": [
     {
-      "title": "Is it fair to ask a family member for a loan right before Christmas?",
-      "url": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "when": "2026-12-22T01:35:00.000Z"
+      "title": "ASML shares fall 3% after House passes bill tightening AI export controls",
+      "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+      "source": "CNBC",
+      "when": "2026-12-22T08:39:46.000Z"
+    },
+    {
+      "title": "SAP looks to catch up in AI with Pigment deal. Source puts price at $3 billion",
+      "url": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html",
+      "source": "CNBC",
+      "when": "2026-12-22T08:03:00.000Z"
+    },
+    {
+      "title": "Inside the Nordics' 'total defense' model, as the rest of the world takes notice",
+      "url": "https://www.cnbc.com/2026/12/22/nordics-total-defense-cyberattacks-hybrid-warfare.html",
+      "source": "CNBC",
+      "when": "2026-12-22T06:00:01.000Z"
     },
     {
       "title": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
       "url": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
       "source": "CNBC",
-      "when": "2026-12-22T01:14:14.000Z"
+      "when": "2026-12-22T05:53:00.000Z"
     },
     {
-      "title": "Nike ends lifetime deal with Kevin Durant",
+      "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+      "url": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "when": "2026-12-22T05:35:00.000Z"
+    },
+    {
+      "title": "Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote",
+      "url": "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html",
+      "source": "CNBC",
+      "when": "2026-12-22T04:04:18.000Z"
+    },
+    {
+      "title": "Kevin Durant 'shocked and saddened' after Nike terminates lifetime deal",
       "url": "https://www.cnbc.com/2026/12/21/nike-ends-lifetime-deal-with-kevin-durant-.html",
       "source": "CNBC",
-      "when": "2026-12-22T00:41:06.000Z"
+      "when": "2026-12-22T03:10:35.000Z"
+    },
+    {
+      "title": "Congress passes bill to ban prediction market event contracts on terrorism, death, war and military operations",
+      "url": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html",
+      "source": "CNBC",
+      "when": "2026-12-22T02:53:49.000Z"
+    },
+    {
+      "title": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
+      "url": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
+      "source": "CNBC",
+      "when": "2026-12-22T02:48:32.000Z"
+    },
+    {
+      "title": "Is it fair to ask a family member for a loan right before Christmas?",
+      "url": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "when": "2026-12-22T01:35:00.000Z"
     },
     {
       "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
@@ -91,18 +133,6 @@
       "when": "2026-12-21T23:45:00.000Z"
     },
     {
-      "title": "Congress passes bill to ban prediction market event contracts on terrorism, death, war and military operations",
-      "url": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html",
-      "source": "CNBC",
-      "when": "2026-12-21T23:37:11.000Z"
-    },
-    {
-      "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-      "url": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "when": "2026-12-21T23:35:00.000Z"
-    },
-    {
       "title": "Jim Cramer breaks down the catalysts behind Wall Street's remarkable turnaround",
       "url": "https://www.cnbc.com/2026/12/21/cramer-breaks-down-catalysts-behind-wall-streets-shocking-turnaround.html",
       "source": "CNBC",
@@ -113,36 +143,6 @@
       "url": "https://www.marketwatch.com/story/spacex-shares-are-landing-in-trump-accounts-this-is-the-best-way-to-use-that-investment-a6094c69?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "when": "2026-12-21T23:25:00.000Z"
-    },
-    {
-      "title": "Buy-now-pay-later may push teens to overspend. Here's how to prepare them.",
-      "url": "https://www.marketwatch.com/story/buy-now-pay-later-is-a-slippery-slope-for-teens-learning-to-use-money-f8f56c24?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "when": "2026-12-21T22:47:00.000Z"
-    },
-    {
-      "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
-      "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
-      "source": "CNBC",
-      "when": "2026-12-21T22:08:11.000Z"
-    },
-    {
-      "title": "Washington moves to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce.",
-      "url": "https://www.marketwatch.com/story/washingtons-on-track-to-curb-foreign-access-to-ai-chips-what-it-means-for-nvidia-and-the-u-s-china-trade-truce-a449ba26?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "when": "2026-12-21T22:07:00.000Z"
-    },
-    {
-      "title": "Christmas tree indicator points to cautious consumer spending",
-      "url": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html",
-      "source": "CNBC",
-      "when": "2026-12-21T21:47:30.000Z"
-    },
-    {
-      "title": "Anthropic falls below the $2 trillion market-cap mark just one session after hitting the milestone",
-      "url": "https://www.marketwatch.com/story/anthropics-stock-heads-for-worst-day-since-ipo-as-nasdaq-100-inclusion-fails-to-provide-a-lift-3a2d2f85?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "when": "2026-12-21T21:47:00.000Z"
     }
   ],
   "errors": [
