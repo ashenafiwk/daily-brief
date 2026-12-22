@@ -1,148 +1,148 @@
 {
-  "fetched": "2026-12-22T08:44:36.546Z",
-  "fetchedLabel": "Dec 22, 3:44 AM ET",
+  "fetched": "2026-12-22T16:33:26.371Z",
+  "fetchedLabel": "Dec 22, 11:33 AM ET",
   "quotes": [
     {
       "name": "S&P 500",
-      "value": "7,349.16",
-      "chg": "+364.58",
-      "pct": "+5.22%",
+      "value": "7,293.62",
+      "chg": "+400.16",
+      "pct": "+5.80%",
       "dir": "up"
     },
     {
       "name": "Nasdaq",
-      "value": "25,017.28",
-      "chg": "+1708.53",
-      "pct": "+7.33%",
+      "value": "24,633.34",
+      "chg": "+1526.91",
+      "pct": "+6.61%",
       "dir": "up"
     },
     {
       "name": "Dow 30",
-      "value": "49,799.83",
-      "chg": "+1300.28",
-      "pct": "+2.68%",
+      "value": "49,676.65",
+      "chg": "+1963.14",
+      "pct": "+4.11%",
       "dir": "up"
     },
     {
       "name": "Russell 2000",
-      "value": "2,695.66",
-      "chg": "+75.08",
-      "pct": "+2.86%",
+      "value": "2,678.14",
+      "chg": "+92.59",
+      "pct": "+3.58%",
       "dir": "up"
     },
     {
       "name": "10Y Treasury",
-      "value": "5.01%",
-      "chg": "+0.17",
-      "pct": "+3.53%",
+      "value": "5.02%",
+      "chg": "+0.12",
+      "pct": "+2.47%",
       "dir": "up"
     },
     {
       "name": "Crude (WTI)",
-      "value": "$82.49",
-      "chg": "+0.98",
-      "pct": "+1.20%",
+      "value": "$84.49",
+      "chg": "+2.98",
+      "pct": "+3.66%",
       "dir": "up"
     },
     {
       "name": "Gold",
-      "value": "$3,611.70",
-      "chg": "-122.90",
-      "pct": "-3.29%",
+      "value": "$3,610.30",
+      "chg": "-124.30",
+      "pct": "-3.33%",
       "dir": "down"
     },
     {
       "name": "VIX",
-      "value": "17.57",
-      "chg": "-6.20",
-      "pct": "-26.08%",
+      "value": "17.71",
+      "chg": "-6.06",
+      "pct": "-25.49%",
       "dir": "down"
     }
   ],
   "headlines": [
     {
-      "title": "ASML shares fall 3% after House passes bill tightening AI export controls",
-      "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
-      "source": "CNBC",
-      "when": "2026-12-22T08:39:46.000Z"
-    },
-    {
       "title": "SAP looks to catch up in AI with Pigment deal. Source puts price at $3 billion",
       "url": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html",
       "source": "CNBC",
-      "when": "2026-12-22T08:03:00.000Z"
+      "when": "2026-12-22T16:32:32.000Z"
     },
     {
-      "title": "Inside the Nordics' 'total defense' model, as the rest of the world takes notice",
-      "url": "https://www.cnbc.com/2026/12/22/nordics-total-defense-cyberattacks-hybrid-warfare.html",
+      "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
+      "url": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
       "source": "CNBC",
-      "when": "2026-12-22T06:00:01.000Z"
+      "when": "2026-12-22T16:30:11.000Z"
     },
     {
-      "title": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
-      "url": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
+      "title": "Jim Cramer says these 5 stocks are buys as China chip curbs rattle the market",
+      "url": "https://www.cnbc.com/investingclub/2026/12/22/jim-cramer-says-these-5-stocks-are-buys-as-china-chip-curbs-rattle-the-market.html",
       "source": "CNBC",
-      "when": "2026-12-22T05:53:00.000Z"
+      "when": "2026-12-22T16:25:16.000Z"
     },
     {
-      "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-      "url": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
+      "title": "What happens if Jensen Huang gets 'hit by a bus'? Nvidia now has a partial answer on succession.",
+      "url": "https://www.marketwatch.com/story/what-happens-if-jensen-huang-gets-hit-by-a-bus-nvidia-now-has-a-partial-answer-on-succession-0938d70b?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "when": "2026-12-22T05:35:00.000Z"
+      "when": "2026-12-22T16:25:00.000Z"
     },
     {
-      "title": "Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote",
-      "url": "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html",
+      "title": "Senate Democrat calls Hegseth to testify before Congress on Iran war",
+      "url": "https://www.cnbc.com/2026/12/22/senate-democrat-hegseth-testify-iran-war.html",
       "source": "CNBC",
-      "when": "2026-12-22T04:04:18.000Z"
+      "when": "2026-12-22T16:23:03.000Z"
     },
     {
-      "title": "Kevin Durant 'shocked and saddened' after Nike terminates lifetime deal",
-      "url": "https://www.cnbc.com/2026/12/21/nike-ends-lifetime-deal-with-kevin-durant-.html",
+      "title": "Trump touts SpaceX stock gift. How Trump Accounts compare with 529s and custodial accounts",
+      "url": "https://www.cnbc.com/2026/12/22/trump-accounts-529-plans-custodial-accounts-year-end-gifts.html",
       "source": "CNBC",
-      "when": "2026-12-22T03:10:35.000Z"
+      "when": "2026-12-22T16:11:38.000Z"
     },
     {
-      "title": "Congress passes bill to ban prediction market event contracts on terrorism, death, war and military operations",
-      "url": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html",
-      "source": "CNBC",
-      "when": "2026-12-22T02:53:49.000Z"
-    },
-    {
-      "title": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
-      "url": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
-      "source": "CNBC",
-      "when": "2026-12-22T02:48:32.000Z"
-    },
-    {
-      "title": "Is it fair to ask a family member for a loan right before Christmas?",
-      "url": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
+      "title": "I'm 32 and want to invest in prediction markets. Is this a bad way to diversify my portfolio?",
+      "url": "https://www.marketwatch.com/story/im-32-and-want-to-invest-in-prediction-markets-is-this-a-bad-way-to-diversify-my-portfolio-a2a20088?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "when": "2026-12-22T01:35:00.000Z"
+      "when": "2026-12-22T16:11:00.000Z"
     },
     {
-      "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
-      "url": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
+      "title": "Home buyers may be stuck with 7% mortgage rates next year. Blame the AI borrowing spree.",
+      "url": "https://www.marketwatch.com/story/home-buyers-may-be-stuck-with-7-mortgage-rates-next-year-blame-the-ai-borrowing-spree-affb14c2?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "when": "2026-12-22T16:10:00.000Z"
+    },
+    {
+      "title": "Chip stocks fall after House passes bill tightening AI export controls",
+      "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
       "source": "CNBC",
-      "when": "2026-12-22T00:32:05.000Z"
+      "when": "2026-12-22T15:58:51.000Z"
+    },
+    {
+      "title": "Comcast co-CEO Brian Roberts to sell Versant stake to investor Len Blavatnik",
+      "url": "https://www.cnbc.com/2026/12/22/comcast-brian-roberts-versant-stake-len-blavatnik.html",
+      "source": "CNBC",
+      "when": "2026-12-22T15:46:19.000Z"
+    },
+    {
+      "title": "'She has no plans for marriage': My daughter, 39, earns $115,000, lives rent-free — but only has $30,000 for retirement. What s...",
+      "url": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "when": "2026-12-22T15:31:00.000Z"
+    },
+    {
+      "title": "Ready to retire? Answer these 5 questions to make sure your life after work is a happy one.",
+      "url": "https://www.marketwatch.com/story/ready-to-retire-answer-these-5-questions-to-make-sure-your-life-after-work-is-a-happy-one-ad372f87?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "when": "2026-12-22T15:29:00.000Z"
     },
     {
       "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
       "url": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "when": "2026-12-21T23:45:00.000Z"
+      "when": "2026-12-22T15:15:00.000Z"
     },
     {
-      "title": "Jim Cramer breaks down the catalysts behind Wall Street's remarkable turnaround",
-      "url": "https://www.cnbc.com/2026/12/21/cramer-breaks-down-catalysts-behind-wall-streets-shocking-turnaround.html",
-      "source": "CNBC",
-      "when": "2026-12-21T23:25:01.000Z"
-    },
-    {
-      "title": "SpaceX shares are landing in 'Trump accounts.' This is the best way to use that investment.",
-      "url": "https://www.marketwatch.com/story/spacex-shares-are-landing-in-trump-accounts-this-is-the-best-way-to-use-that-investment-a6094c69?mod=mw_rss_topstories",
+      "title": "Is it fair to ask a family member for a loan right before Christmas?",
+      "url": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "when": "2026-12-21T23:25:00.000Z"
+      "when": "2026-12-22T15:00:00.000Z"
     }
   ],
   "errors": [
