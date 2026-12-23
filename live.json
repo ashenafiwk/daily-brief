@@ -1,6 +1,6 @@
 {
-  "fetched": "2026-12-23T02:00:26.220Z",
-  "fetchedLabel": "Dec 22, 9:00 PM ET",
+  "fetched": "2026-12-23T08:59:28.099Z",
+  "fetchedLabel": "Dec 23, 3:59 AM ET",
   "quotes": [
     {
       "name": "S&P 500",
@@ -18,9 +18,9 @@
     },
     {
       "name": "Dow 30",
-      "value": "49,781.23",
-      "chg": "+2067.72",
-      "pct": "+4.33%",
+      "value": "49,799.80",
+      "chg": "+2086.29",
+      "pct": "+4.37%",
       "dir": "up"
     },
     {
@@ -39,27 +39,57 @@
     },
     {
       "name": "Crude (WTI)",
-      "value": "$84.16",
-      "chg": "+2.65",
-      "pct": "+3.25%",
+      "value": "$82.56",
+      "chg": "+1.31",
+      "pct": "+1.61%",
       "dir": "up"
     },
     {
       "name": "Gold",
-      "value": "$3,612.70",
-      "chg": "-121.90",
-      "pct": "-3.26%",
+      "value": "$3,622.20",
+      "chg": "-55.70",
+      "pct": "-1.51%",
       "dir": "down"
     },
     {
       "name": "VIX",
-      "value": "17.35",
-      "chg": "-6.42",
-      "pct": "-27.01%",
+      "value": "17.32",
+      "chg": "-3.06",
+      "pct": "-15.01%",
       "dir": "down"
     }
   ],
   "headlines": [
+    {
+      "title": "Nvidia's $70 billion investment spree in 2026 deepens AI companies' reliance on chipmaker",
+      "url": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html",
+      "source": "CNBC",
+      "when": "2026-12-23T08:46:15.000Z"
+    },
+    {
+      "title": "America's relationships and global order will be tested in 2027's electoral supercycle",
+      "url": "https://www.cnbc.com/2026/12/23/2027-elections-france-nato-ukraine.html",
+      "source": "CNBC",
+      "when": "2026-12-23T07:17:30.000Z"
+    },
+    {
+      "title": "Japan's megabanks are betting billions on India's credit boom",
+      "url": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
+      "source": "CNBC",
+      "when": "2026-12-23T05:07:39.000Z"
+    },
+    {
+      "title": "OpenAI's 'wedding' report shows the risks of humanizing AI, experts say",
+      "url": "https://www.cnbc.com/2026/12/23/openai-wedding-ai-language-trust.html",
+      "source": "CNBC",
+      "when": "2026-12-23T04:45:19.000Z"
+    },
+    {
+      "title": "Trump says 'no immediate plan' for new military action against Iran",
+      "url": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html",
+      "source": "CNBC",
+      "when": "2026-12-23T03:11:07.000Z"
+    },
     {
       "title": "Is it fair to ask a family member for a loan right before Christmas?",
       "url": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
@@ -113,36 +143,6 @@
       "url": "https://www.cnbc.com/2026/12/22/nvidia-inverse-etf-performance-and-risks.html",
       "source": "CNBC",
       "when": "2026-12-22T23:24:32.000Z"
-    },
-    {
-      "title": "Jim Cramer identifies 5 stock market 'no-fly zones' for investors to avoid",
-      "url": "https://www.cnbc.com/2026/12/22/jim-cramer-5-stock-market-no-fly-zones-for-investors-to-avoid.html",
-      "source": "CNBC",
-      "when": "2026-12-22T23:12:44.000Z"
-    },
-    {
-      "title": "Nvidia and other chip stocks slide after the Match Act passes. China's next move is the big question.",
-      "url": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "when": "2026-12-22T22:45:00.000Z"
-    },
-    {
-      "title": "Trump leaves open whether he'll sign AI chip export control bill",
-      "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
-      "source": "CNBC",
-      "when": "2026-12-22T22:38:03.000Z"
-    },
-    {
-      "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-      "url": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "when": "2026-12-22T21:45:00.000Z"
-    },
-    {
-      "title": "Israel's Eisenkot lands in Florida for first meeting with Trump",
-      "url": "https://www.cnbc.com/2026/12/22/israel-eisenkot-trump.html",
-      "source": "CNBC",
-      "when": "2026-12-22T21:22:48.000Z"
     }
   ],
   "errors": [
