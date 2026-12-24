@@ -1,6 +1,6 @@
 {
-  "fetched": "2026-12-24T01:47:59.902Z",
-  "fetchedLabel": "Dec 23, 8:47 PM ET",
+  "fetched": "2026-12-24T08:31:28.015Z",
+  "fetchedLabel": "Dec 24, 3:31 AM ET",
   "quotes": [
     {
       "name": "S&P 500",
@@ -18,8 +18,8 @@
     },
     {
       "name": "Dow 30",
-      "value": "50,106.46",
-      "chg": "+2190.04",
+      "value": "50,106.50",
+      "chg": "+2190.08",
       "pct": "+4.57%",
       "dir": "up"
     },
@@ -39,27 +39,57 @@
     },
     {
       "name": "Crude (WTI)",
-      "value": "$81.39",
-      "chg": "+0.14",
-      "pct": "+0.17%",
-      "dir": "up"
+      "value": "$80.93",
+      "chg": "-0.32",
+      "pct": "-0.39%",
+      "dir": "down"
     },
     {
       "name": "Gold",
-      "value": "$3,629.50",
-      "chg": "-48.40",
-      "pct": "-1.32%",
+      "value": "$3,667.50",
+      "chg": "-10.40",
+      "pct": "-0.28%",
       "dir": "down"
     },
     {
       "name": "VIX",
-      "value": "15.68",
-      "chg": "-4.70",
-      "pct": "-23.06%",
+      "value": "15.67",
+      "chg": "-1.72",
+      "pct": "-9.89%",
       "dir": "down"
     }
   ],
   "headlines": [
+    {
+      "title": "U.S. and China extend trade truce by six months as tensions mount over chip-export bill",
+      "url": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "when": "2026-12-24T08:03:00.000Z"
+    },
+    {
+      "title": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
+      "url": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
+      "source": "CNBC",
+      "when": "2026-12-24T06:41:17.000Z"
+    },
+    {
+      "title": "The controversial Rosebank oil field in Britain highlights a global energy tension",
+      "url": "https://www.cnbc.com/2026/12/24/rosebank-oil-field-uk-approval-north-sea.html",
+      "source": "CNBC",
+      "when": "2026-12-24T06:07:43.000Z"
+    },
+    {
+      "title": "AI is accelerating cyberattacks — experts warn of even more damage in 2027",
+      "url": "https://www.cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html",
+      "source": "CNBC",
+      "when": "2026-12-24T06:00:02.000Z"
+    },
+    {
+      "title": "AI is getting smarter than people, Sam Altman warns — as he pitches new federal guardrails",
+      "url": "https://www.marketwatch.com/story/ai-is-getting-smarter-than-people-sam-altman-warns-as-he-pitches-new-federal-guardrails-7d327936?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "when": "2026-12-24T02:52:00.000Z"
+    },
     {
       "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
       "url": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
@@ -109,40 +139,10 @@
       "when": "2026-12-23T22:12:49.000Z"
     },
     {
-      "title": "U.S. and China extend trade truce by six months as tensions mount over chip-export bill",
-      "url": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "when": "2026-12-23T22:03:00.000Z"
-    },
-    {
       "title": "'My wife thinks I'd be foolish to give him money': My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
       "url": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "when": "2026-12-23T22:00:00.000Z"
-    },
-    {
-      "title": "SpaceX says it found 'extensive' unauthorized drone use by Ukraine after Starlink speed limits",
-      "url": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
-      "source": "CNBC",
-      "when": "2026-12-23T21:55:01.000Z"
-    },
-    {
-      "title": "Anthropic's stock jumps 10% as analysts chart a path to more gains in 2027",
-      "url": "https://www.marketwatch.com/story/anthropics-stock-jumps-10-as-analysts-chart-a-path-to-more-gains-in-2027-5713d15e?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "when": "2026-12-23T21:44:00.000Z"
-    },
-    {
-      "title": "Altimeter's Gerstner got back into buying Nvidia and CoreWeave after stocks got 'too cheap to ignore'",
-      "url": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
-      "source": "CNBC",
-      "when": "2026-12-23T21:37:12.000Z"
-    },
-    {
-      "title": "'This keeps me awake at night': Could rogue AI agents empty my bank account and life savings?",
-      "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "when": "2026-12-23T21:30:00.000Z"
     }
   ],
   "errors": [
