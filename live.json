@@ -1,6 +1,6 @@
 {
-  "fetched": "2026-12-25T01:37:42.397Z",
-  "fetchedLabel": "Dec 24, 8:37 PM ET",
+  "fetched": "2026-12-25T08:46:51.680Z",
+  "fetchedLabel": "Dec 25, 3:46 AM ET",
   "quotes": [
     {
       "name": "S&P 500",
@@ -18,8 +18,8 @@
     },
     {
       "name": "Dow 30",
-      "value": "50,539.15",
-      "chg": "+1565.36",
+      "value": "50,539.10",
+      "chg": "+1565.31",
       "pct": "+3.20%",
       "dir": "up"
     },
@@ -54,12 +54,18 @@
     {
       "name": "VIX",
       "value": "14.82",
-      "chg": "-2.57",
-      "pct": "-14.78%",
+      "chg": "-2.18",
+      "pct": "-12.82%",
       "dir": "down"
     }
   ],
   "headlines": [
+    {
+      "title": "Copper faces a $332 billion mining investment gap even as prices slide",
+      "url": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html",
+      "source": "CNBC",
+      "when": "2026-12-25T02:26:05.000Z"
+    },
     {
       "title": "UAE 'Spy Sheikh' gives up 49% stake in Trump family's proposed crypto bank, source says",
       "url": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
@@ -137,12 +143,6 @@
       "url": "https://www.cnbc.com/investingclub/2026/12/24/christmas-eve-rally-lifts-our-stocks-and-why-were-not-sweating-metas-glasses-setback.html",
       "source": "CNBC",
       "when": "2026-12-24T16:44:04.000Z"
-    },
-    {
-      "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
-      "url": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
-      "source": "CNBC",
-      "when": "2026-12-24T16:34:28.000Z"
     }
   ],
   "errors": [
