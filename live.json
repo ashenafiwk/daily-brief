@@ -1,6 +1,6 @@
 {
-  "fetched": "2026-12-26T19:36:45.059Z",
-  "fetchedLabel": "Dec 26, 2:36 PM ET",
+  "fetched": "2026-12-26T23:28:26.725Z",
+  "fetchedLabel": "Dec 26, 6:28 PM ET",
   "quotes": [
     {
       "name": "S&P 500",
@@ -39,9 +39,9 @@
     },
     {
       "name": "Crude (WTI)",
-      "value": "$80.93",
-      "chg": "-1.01",
-      "pct": "-1.23%",
+      "value": "$80.63",
+      "chg": "-1.31",
+      "pct": "-1.60%",
       "dir": "down"
     },
     {
@@ -60,6 +60,18 @@
     }
   ],
   "headlines": [
+    {
+      "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
+      "url": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
+      "source": "CNBC",
+      "when": "2026-12-26T21:04:40.000Z"
+    },
+    {
+      "title": "'The house feels hostile as we age': We spent $35,000 making our 'forever' home safe for our retirement",
+      "url": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "when": "2026-12-26T19:58:00.000Z"
+    },
     {
       "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
       "url": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
@@ -113,18 +125,6 @@
       "url": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "when": "2026-12-26T17:56:00.000Z"
-    },
-    {
-      "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
-      "url": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
-      "source": "CNBC",
-      "when": "2026-12-26T17:15:53.000Z"
-    },
-    {
-      "title": "3 reasons this is a great time to buy stocks — and 3 stocks that insiders love",
-      "url": "https://www.marketwatch.com/story/3-reasons-why-this-is-a-great-time-to-buy-stocks-and-3-stocks-that-insiders-love-e597b053?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "when": "2026-12-26T17:10:00.000Z"
     },
     {
       "title": "Decide this for me! Should we ditch NYC with our 2 young kids for life in the countryside?",
