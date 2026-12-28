@@ -1,6 +1,6 @@
 {
-  "fetched": "2026-12-28T01:31:16.162Z",
-  "fetchedLabel": "Dec 27, 8:31 PM ET",
+  "fetched": "2026-12-28T09:32:11.423Z",
+  "fetchedLabel": "Dec 28, 4:32 AM ET",
   "quotes": [
     {
       "name": "S&P 500",
@@ -39,32 +39,68 @@
     },
     {
       "name": "Crude (WTI)",
-      "value": "$80.07",
-      "chg": "-1.87",
-      "pct": "-2.28%",
+      "value": "$81.16",
+      "chg": "-3.18",
+      "pct": "-3.77%",
       "dir": "down"
     },
     {
       "name": "Gold",
-      "value": "$3,641.30",
-      "chg": "+5.40",
-      "pct": "+0.15%",
+      "value": "$3,615.90",
+      "chg": "+8.60",
+      "pct": "+0.24%",
       "dir": "up"
     },
     {
       "name": "VIX",
-      "value": "14.82",
-      "chg": "-2.18",
-      "pct": "-12.82%",
+      "value": "17.14",
+      "chg": "-0.21",
+      "pct": "-1.21%",
       "dir": "down"
     }
   ],
   "headlines": [
     {
+      "title": "Trump says U.S. launched a 'precision strike' against Cuba",
+      "url": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
+      "source": "CNBC",
+      "when": "2026-12-28T09:22:37.000Z"
+    },
+    {
+      "title": "How the world's super rich are investing in 2027 — and what they're avoiding",
+      "url": "https://www.cnbc.com/2026/12/28/billionaire-investing-2027.html",
+      "source": "CNBC",
+      "when": "2026-12-28T06:00:01.000Z"
+    },
+    {
+      "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
+      "url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
+      "source": "CNBC",
+      "when": "2026-12-28T04:04:59.000Z"
+    },
+    {
+      "title": "From a Kospi boom to K-pop AI: How the technology reshaped South Korea in 2026",
+      "url": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
+      "source": "CNBC",
+      "when": "2026-12-28T03:51:54.000Z"
+    },
+    {
+      "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
+      "url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
+      "source": "CNBC",
+      "when": "2026-12-28T02:29:02.000Z"
+    },
+    {
       "title": "Japan's megabanks are betting billions on India's credit boom",
       "url": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
       "source": "CNBC",
-      "when": "2026-12-28T01:22:23.000Z"
+      "when": "2026-12-28T02:01:54.000Z"
+    },
+    {
+      "title": "Asia's year in review: Who had it best — and who had it worst — in 2026",
+      "url": "https://www.cnbc.com/2026/12/28/asias-year-in-review-who-had-it-best-and-who-had-it-worst-in-2026.html",
+      "source": "CNBC",
+      "when": "2026-12-28T01:54:58.000Z"
     },
     {
       "title": "'I'm no Warren Buffett': I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
@@ -85,12 +121,6 @@
       "when": "2026-12-28T00:15:00.000Z"
     },
     {
-      "title": "Asia's year in review: Who had it best — and who had it worst — in 2026",
-      "url": "https://www.cnbc.com/2026/12/28/asias-year-in-review-who-had-it-best-and-who-had-it-worst-in-2026.html",
-      "source": "CNBC",
-      "when": "2026-12-27T23:54:57.000Z"
-    },
-    {
       "title": "Trump says he will let export-control bill become law without his signature",
       "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
       "source": "CNBC",
@@ -103,12 +133,6 @@
       "when": "2026-12-27T22:56:00.000Z"
     },
     {
-      "title": "Lawmakers recoil from potential war with Cuba, as Trump intensifies threats",
-      "url": "https://www.cnbc.com/2026/12/27/lawmakers-recoil-from-potential-war-with-cuba-as-trump-intensifies-threats.html",
-      "source": "CNBC",
-      "when": "2026-12-27T22:45:36.000Z"
-    },
-    {
       "title": "2 big things we're watching in the stock market in the week ahead",
       "url": "https://www.cnbc.com/investingclub/2026/12/27/2-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html",
       "source": "CNBC",
@@ -119,30 +143,6 @@
       "url": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "when": "2026-12-27T21:54:00.000Z"
-    },
-    {
-      "title": "The stock market hasn't bottomed yet. Here's why I'm buying anyway.",
-      "url": "https://www.marketwatch.com/story/the-stock-market-hasnt-bottomed-yet-heres-why-im-buying-anyway-aa98ac39?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "when": "2026-12-27T18:29:00.000Z"
-    },
-    {
-      "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
-      "url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "when": "2026-12-27T17:00:00.000Z"
-    },
-    {
-      "title": "'I work full time': I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
-      "url": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "when": "2026-12-27T16:45:00.000Z"
-    },
-    {
-      "title": "'We'll never run out of money': My husband and I are retired with $3 million. Why do I feel guilty about our good fortune?",
-      "url": "https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "when": "2026-12-27T16:25:00.000Z"
     }
   ],
   "errors": [
