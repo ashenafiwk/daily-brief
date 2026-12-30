@@ -1,33 +1,33 @@
 {
-  "fetched": "2026-12-29T20:19:04.126Z",
-  "fetchedLabel": "Dec 29, 3:19 PM ET",
+  "fetched": "2026-12-30T01:28:27.241Z",
+  "fetchedLabel": "Dec 29, 8:28 PM ET",
   "quotes": [
     {
       "name": "S&P 500",
-      "value": "7,393.27",
-      "chg": "+44.11",
+      "value": "7,393.40",
+      "chg": "+44.24",
       "pct": "+0.60%",
       "dir": "up"
     },
     {
       "name": "Nasdaq",
-      "value": "24,925.61",
-      "chg": "-91.67",
-      "pct": "-0.37%",
+      "value": "24,936.33",
+      "chg": "-80.95",
+      "pct": "-0.32%",
       "dir": "down"
     },
     {
       "name": "Dow 30",
-      "value": "50,489.73",
-      "chg": "+689.90",
-      "pct": "+1.39%",
+      "value": "50,455.94",
+      "chg": "+656.11",
+      "pct": "+1.32%",
       "dir": "up"
     },
     {
       "name": "Russell 2000",
-      "value": "2,682.82",
-      "chg": "-12.84",
-      "pct": "-0.48%",
+      "value": "2,686.33",
+      "chg": "-9.33",
+      "pct": "-0.35%",
       "dir": "down"
     },
     {
@@ -39,38 +39,80 @@
     },
     {
       "name": "Crude (WTI)",
-      "value": "$78.80",
-      "chg": "-2.49",
-      "pct": "-3.06%",
+      "value": "$78.40",
+      "chg": "-2.89",
+      "pct": "-3.56%",
       "dir": "down"
     },
     {
       "name": "Gold",
-      "value": "$3,553.20",
-      "chg": "-65.40",
-      "pct": "-1.81%",
+      "value": "$3,550.40",
+      "chg": "-68.20",
+      "pct": "-1.88%",
       "dir": "down"
     },
     {
       "name": "VIX",
-      "value": "15.62",
-      "chg": "-0.06",
-      "pct": "-0.38%",
+      "value": "15.55",
+      "chg": "-0.13",
+      "pct": "-0.83%",
       "dir": "down"
     }
   ],
   "headlines": [
     {
+      "title": "My brother kindly took in our father — but now he's evicting my sisters from our family home. What can I do?",
+      "url": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "when": "2026-12-30T00:00:00.000Z"
+    },
+    {
+      "title": "China's stock market is headed for its worst year since 2022. Here's what to expect in 2027",
+      "url": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
+      "source": "CNBC",
+      "when": "2026-12-29T23:59:49.000Z"
+    },
+    {
+      "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
+      "url": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "when": "2026-12-29T23:45:00.000Z"
+    },
+    {
+      "title": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
+      "url": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "when": "2026-12-29T23:40:00.000Z"
+    },
+    {
+      "title": "AI's top CEOs to face off with new Democratic-led Congress. Why more safety rules could benefit Big Tech.",
+      "url": "https://www.marketwatch.com/story/ais-top-ceos-to-face-off-with-new-democratic-led-congress-why-more-safety-rules-could-benefit-big-tech-4a8c995d?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "when": "2026-12-29T23:11:00.000Z"
+    },
+    {
+      "title": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
+      "url": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
+      "source": "CNBC",
+      "when": "2026-12-29T21:53:43.000Z"
+    },
+    {
+      "title": "What Trump's Cuba strike could mean for China's Taiwan plans",
+      "url": "https://www.cnbc.com/2026/12/29/trump-cuba-china-taiwan.html",
+      "source": "CNBC",
+      "when": "2026-12-29T21:31:47.000Z"
+    },
+    {
+      "title": "Dow and S&P 500 see their first 'death crosses' since April 2025",
+      "url": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "when": "2026-12-29T21:12:00.000Z"
+    },
+    {
       "title": "Google says attacker stole code of Gemini AI models in cyber breach",
       "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
       "source": "CNBC",
-      "when": "2026-12-29T19:44:35.000Z"
-    },
-    {
-      "title": "Dow and S&P 500 are on track for their first 'death crosses' since April 2025",
-      "url": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "when": "2026-12-29T19:41:00.000Z"
+      "when": "2026-12-29T21:08:46.000Z"
     },
     {
       "title": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way",
@@ -83,12 +125,6 @@
       "url": "https://www.cnbc.com/investingclub/2026/12/29/what-new-memory-price-forecasts-mean-for-micron-plus-starbucks-experiments.html",
       "source": "CNBC",
       "when": "2026-12-29T19:27:36.000Z"
-    },
-    {
-      "title": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
-      "url": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
-      "source": "CNBC",
-      "when": "2026-12-29T19:01:43.000Z"
     },
     {
       "title": "Net-zero economy? GDP could show no growth at the end of 2026 — but don't be fooled.",
@@ -107,42 +143,6 @@
       "url": "https://www.marketwatch.com/story/what-if-theres-no-santa-claus-rally-again-this-year-why-investors-shouldnt-panic-about-2027-1f10b623?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "when": "2026-12-29T18:05:00.000Z"
-    },
-    {
-      "title": "Blackstone's new real estate co-chief explains how to make data centers a safe bet",
-      "url": "https://www.cnbc.com/2026/12/29/blackstones-global-co-head-of-real-estate-on-what-hes-buying-now.html",
-      "source": "CNBC",
-      "when": "2026-12-29T17:56:37.000Z"
-    },
-    {
-      "title": "Want to work less but not ready to retire? Here's how to make the shift.",
-      "url": "https://www.marketwatch.com/story/want-to-work-less-but-not-ready-to-retire-heres-how-to-make-the-shift-0001cdf7?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "when": "2026-12-29T17:52:00.000Z"
-    },
-    {
-      "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
-      "url": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "when": "2026-12-29T17:30:00.000Z"
-    },
-    {
-      "title": "Aptiv investors get more bad news. Wall Street still thinks the stock can take off.",
-      "url": "https://www.marketwatch.com/story/aptiv-investors-get-more-bad-news-wall-street-still-thinks-the-stock-can-take-off-99089c4d?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "when": "2026-12-29T17:26:00.000Z"
-    },
-    {
-      "title": "'The house feels hostile as we age': We spent $35,000 making our 'forever' home safe for our retirement",
-      "url": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "when": "2026-12-29T17:04:00.000Z"
-    },
-    {
-      "title": "If you trade on prediction markets, avoid these 4 types of wagers, experts say",
-      "url": "https://www.cnbc.com/make-it/2026/12/29/prediction-market-contracts-to-avoid.html",
-      "source": "CNBC",
-      "when": "2026-12-29T16:56:12.000Z"
     }
   ],
   "errors": [
