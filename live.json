@@ -1,6 +1,6 @@
 {
-  "fetched": "2026-12-30T01:28:27.241Z",
-  "fetchedLabel": "Dec 29, 8:28 PM ET",
+  "fetched": "2026-12-30T08:29:32.362Z",
+  "fetchedLabel": "Dec 30, 3:29 AM ET",
   "quotes": [
     {
       "name": "S&P 500",
@@ -18,8 +18,8 @@
     },
     {
       "name": "Dow 30",
-      "value": "50,455.94",
-      "chg": "+656.11",
+      "value": "50,455.90",
+      "chg": "+656.07",
       "pct": "+1.32%",
       "dir": "up"
     },
@@ -39,27 +39,87 @@
     },
     {
       "name": "Crude (WTI)",
-      "value": "$78.40",
-      "chg": "-2.89",
-      "pct": "-3.56%",
+      "value": "$77.90",
+      "chg": "-3.39",
+      "pct": "-4.17%",
       "dir": "down"
     },
     {
       "name": "Gold",
-      "value": "$3,550.40",
-      "chg": "-68.20",
-      "pct": "-1.88%",
+      "value": "$3,569.10",
+      "chg": "-49.50",
+      "pct": "-1.37%",
       "dir": "down"
     },
     {
       "name": "VIX",
       "value": "15.55",
-      "chg": "-0.13",
-      "pct": "-0.83%",
-      "dir": "down"
+      "chg": "+0.73",
+      "pct": "+4.93%",
+      "dir": "up"
     }
   ],
   "headlines": [
+    {
+      "title": "Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits",
+      "url": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
+      "source": "CNBC",
+      "when": "2026-12-30T07:50:23.000Z"
+    },
+    {
+      "title": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
+      "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
+      "source": "CNBC",
+      "when": "2026-12-30T07:49:43.000Z"
+    },
+    {
+      "title": "The boldest bitcoin predictions for 2027 are in — from $25,000 to $150,000",
+      "url": "https://www.cnbc.com/2026/12/30/bitcoin-price-predictions-2027.html",
+      "source": "CNBC",
+      "when": "2026-12-30T06:44:35.000Z"
+    },
+    {
+      "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
+      "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+      "source": "CNBC",
+      "when": "2026-12-30T06:23:11.000Z"
+    },
+    {
+      "title": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes",
+      "url": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html",
+      "source": "CNBC",
+      "when": "2026-12-30T06:07:04.000Z"
+    },
+    {
+      "title": "From diamonds to wine, luxury investments are in a downturn — but 'emotional dividends' are paying out",
+      "url": "https://www.cnbc.com/2026/12/30/luxury-collectibles-investment-emotional-yield.html",
+      "source": "CNBC",
+      "when": "2026-12-30T06:00:01.000Z"
+    },
+    {
+      "title": "China's stock market is headed for its worst year since 2022. Here's what to expect in 2027",
+      "url": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
+      "source": "CNBC",
+      "when": "2026-12-30T04:51:27.000Z"
+    },
+    {
+      "title": "Claude Desktop privacy backlash tests Anthropic's safety pitch",
+      "url": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
+      "source": "CNBC",
+      "when": "2026-12-30T04:37:33.000Z"
+    },
+    {
+      "title": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
+      "url": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "when": "2026-12-30T01:45:00.000Z"
+    },
+    {
+      "title": "Dow and S&P 500 see their first 'death crosses' since April 2025",
+      "url": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "when": "2026-12-30T01:33:00.000Z"
+    },
     {
       "title": "My brother kindly took in our father — but now he's evicting my sisters from our family home. What can I do?",
       "url": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
@@ -67,22 +127,10 @@
       "when": "2026-12-30T00:00:00.000Z"
     },
     {
-      "title": "China's stock market is headed for its worst year since 2022. Here's what to expect in 2027",
-      "url": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
-      "source": "CNBC",
-      "when": "2026-12-29T23:59:49.000Z"
-    },
-    {
       "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
       "url": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "when": "2026-12-29T23:45:00.000Z"
-    },
-    {
-      "title": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
-      "url": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "when": "2026-12-29T23:40:00.000Z"
     },
     {
       "title": "AI's top CEOs to face off with new Democratic-led Congress. Why more safety rules could benefit Big Tech.",
@@ -95,54 +143,6 @@
       "url": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
       "source": "CNBC",
       "when": "2026-12-29T21:53:43.000Z"
-    },
-    {
-      "title": "What Trump's Cuba strike could mean for China's Taiwan plans",
-      "url": "https://www.cnbc.com/2026/12/29/trump-cuba-china-taiwan.html",
-      "source": "CNBC",
-      "when": "2026-12-29T21:31:47.000Z"
-    },
-    {
-      "title": "Dow and S&P 500 see their first 'death crosses' since April 2025",
-      "url": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "when": "2026-12-29T21:12:00.000Z"
-    },
-    {
-      "title": "Google says attacker stole code of Gemini AI models in cyber breach",
-      "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
-      "source": "CNBC",
-      "when": "2026-12-29T21:08:46.000Z"
-    },
-    {
-      "title": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way",
-      "url": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "when": "2026-12-29T19:33:00.000Z"
-    },
-    {
-      "title": "What new memory price forecasts mean for Micron — plus, Starbucks experiments",
-      "url": "https://www.cnbc.com/investingclub/2026/12/29/what-new-memory-price-forecasts-mean-for-micron-plus-starbucks-experiments.html",
-      "source": "CNBC",
-      "when": "2026-12-29T19:27:36.000Z"
-    },
-    {
-      "title": "Net-zero economy? GDP could show no growth at the end of 2026 — but don't be fooled.",
-      "url": "https://www.marketwatch.com/story/net-zero-economy-gdp-could-show-no-growth-at-the-end-of-2026-but-dont-be-fooled-19fd449b?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "when": "2026-12-29T18:43:00.000Z"
-    },
-    {
-      "title": "The Saver's Match starts in 2027. Here's who can get up to $1,000 for retirement",
-      "url": "https://www.cnbc.com/2026/12/29/savers-match-2027-eligibility.html",
-      "source": "CNBC",
-      "when": "2026-12-29T18:28:32.000Z"
-    },
-    {
-      "title": "What if there's no 'Santa Claus rally' again this year? Why investors shouldn't panic about 2027.",
-      "url": "https://www.marketwatch.com/story/what-if-theres-no-santa-claus-rally-again-this-year-why-investors-shouldnt-panic-about-2027-1f10b623?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "when": "2026-12-29T18:05:00.000Z"
     }
   ],
   "errors": [
