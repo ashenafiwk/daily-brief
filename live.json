@@ -1,6 +1,6 @@
 {
-  "fetched": "2027-01-01T22:08:31.503Z",
-  "fetchedLabel": "Jan 1, 5:08 PM ET",
+  "fetched": "2027-01-02T02:50:47.913Z",
+  "fetchedLabel": "Jan 1, 9:50 PM ET",
   "quotes": [
     {
       "name": "S&P 500",
@@ -61,10 +61,16 @@
   ],
   "headlines": [
     {
-      "title": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
-      "url": "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html",
+      "title": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+      "url": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "when": "2027-01-02T02:26:00.000Z"
+    },
+    {
+      "title": "Trump says the U.S. has launched airstrikes against Iran",
+      "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
       "source": "CNBC",
-      "when": "2027-01-01T21:01:48.000Z"
+      "when": "2027-01-02T01:47:44.000Z"
     },
     {
       "title": "My husband has two kids. Should they get a share of his $650,000 401(k)?",
@@ -127,22 +133,16 @@
       "when": "2027-01-01T16:00:00.000Z"
     },
     {
-      "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
-      "url": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "when": "2027-01-01T15:45:00.000Z"
-    },
-    {
-      "title": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
-      "url": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html",
-      "source": "CNBC",
-      "when": "2027-01-01T08:05:30.000Z"
-    },
-    {
       "title": "The strongest El Niño in decades is set to push up shipping and food prices in 2027",
       "url": "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html",
       "source": "CNBC",
       "when": "2027-01-01T05:01:01.000Z"
+    },
+    {
+      "title": "Trump hikes Canada auto tariffs to 35%",
+      "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
+      "source": "CNBC",
+      "when": "2026-12-31T23:22:08.000Z"
     }
   ],
   "errors": [
